@@ -1,16 +1,20 @@
 """Offline browser regression against the active visual release."""
-import argparse, csv, math, tempfile
+import argparse, csv, math, tempfile, threading
+from functools import partial
+from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 ROOT=Path(__file__).resolve().parents[1]
-def run(engine, width, height, fixture=None):
+def run(engine, width, height, fixture=None, base_url=None):
     with sync_playwright() as p:
         browser=getattr(p,engine).launch()
-        page=browser.new_page(viewport={"width":width,"height":height},offline=True,accept_downloads=True)
+        page=browser.new_page(viewport={"width":width,"height":height},offline=False,accept_downloads=True)
         errors=[]
         page.on("pageerror",lambda e:errors.append(str(e)))
-        page.set_content((ROOT/"index.html").read_text(encoding="utf-8"),wait_until="domcontentloaded",timeout=30000)
+        # Serve the same static file over loopback; block every nonlocal request.
+        page.route("**/*",lambda route: route.continue_() if route.request.url.startswith(base_url+"/") else route.abort())
+        page.goto(base_url+"/index.html",wait_until="domcontentloaded",timeout=30000)
         page.locator("#storyBars .storybar").first.wait_for()
         assert page.locator("#storyBars .storybar").count()==10
         for y in range(1951,2026):
@@ -48,8 +52,13 @@ def run(engine, width, height, fixture=None):
         assert page.locator("#r13rows tr").count()==50
         if fixture:
             page.locator("#sourceTools").evaluate("(el)=>el.open=true")
-            page.locator("#mirrorFile").set_input_files(str(fixture))
-            page.wait_for_function("window.atlasTest.getState().active==='mpd'",timeout=30000)
+            page.locator("#mirrorFile").set_input_files({"name":fixture.name,"mimeType":"text/csv","buffer":fixture.read_bytes()})
+            try:
+                page.wait_for_function("window.atlasTest.getState().active==='mpd' || document.getElementById('status').textContent.includes('Mirror import failed')",timeout=30000)
+                assert page.evaluate("window.atlasTest.getState().active")=="mpd",page.locator("#status").inner_text()
+            except Exception:
+                print("IMPORT DIAGNOSTICS:",page.locator("#status").inner_text(),errors,flush=True)
+                raise
             rows=page.evaluate("window.atlasTest.sources.mpd.rows")
             assert len(rows)==11460,len(rows)
             with (ROOT/"data/atlas-maddison-top50-full-magnitudes.csv").open() as f:
@@ -84,5 +93,12 @@ if __name__=="__main__":
     p.add_argument("--engine",choices=["chromium","webkit"],required=True)
     p.add_argument("--fixture",type=Path)
     a=p.parse_args()
-    for w,h in [(1440,1000),(390,844)]:
-        run(a.engine,w,h,a.fixture)
+    server=ThreadingHTTPServer(("127.0.0.1",0),partial(SimpleHTTPRequestHandler,directory=str(ROOT)))
+    worker=threading.Thread(target=server.serve_forever,daemon=True)
+    worker.start()
+    try:
+        for w,h in [(1440,1000),(390,844)]:
+            run(a.engine,w,h,a.fixture,f"http://127.0.0.1:{server.server_port}")
+    finally:
+        server.shutdown()
+        server.server_close()
