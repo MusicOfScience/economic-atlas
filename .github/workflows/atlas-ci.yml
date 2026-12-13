@@ -1,0 +1,53 @@
+name: Atlas release checks
+on:
+  push:
+    paths:
+      - 'index.html'
+      - 'data/**'
+      - 'tests/**'
+      - '.github/workflows/atlas-ci.yml'
+      - 'research/**'
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      verify_source:
+        description: 'Also download and verify pinned Maddison source bytes'
+        required: false
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: atlas-ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tests/data_audit.py
+      - if: github.event_name == 'workflow_dispatch' && inputs.verify_source
+        run: python tests/data_audit.py --source
+  browser:
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, webkit]
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.51.0
+      - run: python -m playwright install --with-deps ${{ matrix.engine }}
+      - run: python tests/browser_smoke.py --engine ${{ matrix.engine }}

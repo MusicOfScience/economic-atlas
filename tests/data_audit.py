@@ -1,0 +1,74 @@
+"""Check committed data against Visual RC2; optionally reproduce pinned sources."""
+import argparse, csv, hashlib, io, json, math, re, urllib.request
+from collections import Counter, defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+def read_csv(name):
+    with (ROOT / "data" / name).open(encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+def check(condition, message):
+    if not condition:
+        raise AssertionError(message)
+def get_story():
+    html = (ROOT / "index.html").read_text(encoding="utf-8")
+    return json.loads(re.search(r'<script id="storyData" type="application/json">([\s\S]*?)</script>', html)[1])
+def static_audit():
+    story = get_story()
+    history = story["history"]
+    check(set(map(int, history)) == set(range(1951,2026)), "Year coverage")
+    groups = defaultdict(list)
+    for name, value_key in [
+        ("atlas-maddison-top50-full-magnitudes.csv","gdp_billion_2011_international_dollars"),
+        ("atlas-wdi-2023-2025-top50.csv","gdp_billion_current_international_dollars_rounded")]:
+        for r in read_csv(name):
+            y, rank, value = int(r["year"]), int(r["rank"]), float(r[value_key])
+            check(math.isfinite(value) and value > 0, f"Invalid GDP {y} {rank}")
+            groups[y].append((rank,r["iso3"],value))
+    check(set(groups)==set(range(1951,2026)), "CSV year coverage")
+    for y, rows in groups.items():
+        rows.sort()
+        check([r[0] for r in rows] == list(range(1,51)), f"Rank coverage {y}")
+        check(len({r[1] for r in rows})==50, f"Duplicate economy {y}")
+        check(all(a[2]>=b[2] for a,b in zip(rows,rows[1:])), f"Rank order {y}")
+        check([[c,v] for _,c,v in rows]==history[str(y)], f"Embedded data mismatch {y}")
+    check(sum(map(len,groups.values()))==3750,"Total historical records")
+    for name,key in [("visual-rc2-story","storyData")]:
+        check(json.loads((ROOT/"data/embedded"/(name+".json")).read_text(encoding="utf-8"))==story,"Standalone JSON drift")
+    r=read_csv("atlas-weo-reconciliation.csv")
+    check(len(r)==585, "WEO audit record count")
+    check(sum(x["status"]=="match" for x in r)==572,"WEO matched count")
+    check(all(float(x["embedded_millions"])==float(x["independent_extract_millions"]) for x in r if x["status"]=="match"),"WEO reported match mismatch")
+    print("PASS: 75 years, 3,750 rows, embedded JSON and recorded WEO comparisons.")
+def raw_blob(url,expected):
+    with urllib.request.urlopen(url,timeout=90) as f:
+        raw=f.read()
+    actual=hashlib.sha1(f"blob {len(raw)}\0".encode()+raw).hexdigest()
+    check(actual==expected,f"Pinned source changed: {actual}, expected {expected}")
+    return raw
+def source_audit():
+    raw=raw_blob("https://raw.githubusercontent.com/datasets/gdp-per-capita-long-run/main/data/maddison-gdp-per-capita.csv","20f183dfe47ab9205a3d21c0356b42514277ece1")
+    groups=defaultdict(list)
+    seen=set()
+    for r in csv.DictReader(io.StringIO(raw.decode("utf-8-sig"))):
+        y,c=int(r["year"]),r["country_code"]
+        if not 1951<=y<=2022 or c in {"SUN","CSK","YUG"}: continue
+        try: g,p=float(r["gdp_per_capita"]),float(r["population"])
+        except ValueError: continue
+        if not(math.isfinite(g) and math.isfinite(p) and g>0 and p>0): continue
+        check((y,c) not in seen,f"Duplicate source {y} {c}")
+        seen.add((y,c));groups[y].append((c,g*p/1e9))
+    check(len(seen)==11460,"Source record count")
+    actual={(int(r["year"]),int(r["rank"])):r for r in read_csv("atlas-maddison-top50-full-magnitudes.csv")}
+    for y, rows in groups.items():
+        rows.sort(key=lambda r:-r[1])
+        for i,(c,g) in enumerate(rows[:50],1):
+            a=actual[y,i]
+            check(a["iso3"]==c and int(a["covered_economies"])==len(rows) and abs(float(a["gdp_billion_2011_international_dollars"])-math.floor(g*10+0.5)/10)<1e-8,f"Source mismatch {y} rank {i}")
+    print("PASS: original Maddison bytes verified and 3,600 top-50 values, ranks and coverage reproduced.")
+if __name__=="__main__":
+    p=argparse.ArgumentParser()
+    p.add_argument("--source",action="store_true")
+    a=p.parse_args()
+    static_audit()
+    if a.source: source_audit()
