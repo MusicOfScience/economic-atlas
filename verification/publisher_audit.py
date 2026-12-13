@@ -91,11 +91,15 @@ def un_age():
             rows.append(dict(iso3=r["iso3"],metric=key,embedded_percent=o,official_percent=v,status="missing" if v is None else "match" if abs(o-v)<=.00500001 else "difference"))
     return save("un-working-age",rows)
 
-def weo_workbook():
+def weo_workbook(local_file=None):
     # Exact October 2026 vintage, not the continuously updated DataMapper endpoint.
     from openpyxl import load_workbook
     url="https://data.imf.org/-/media/iData/External-Storage/Documents/0FA3DC49A04D446E9D69DBEB29979E1C/en/WEOOct2026all.xlsx"
-    raw=get(url)
+    if local_file:
+        raw=Path(local_file).read_bytes()
+        META.append({"url":url,"local_file":Path(local_file).name,"bytes":len(raw),"sha256":hashlib.sha256(raw).hexdigest(),"retrieved_utc":datetime.now(timezone.utc).isoformat()})
+    else:
+        raw=get(url)
     expected="2aa4f70a05931197b41ed7e0202dc56eee8d816858ac14521e4f8f5dbc38696c"
     META[-1]["independent_workbook_sha256"]=expected
     META[-1]["matches_independent_workbook_hash"]=hashlib.sha256(raw).hexdigest()==expected
@@ -131,10 +135,11 @@ def weo_workbook():
         old=r["embedded_millions"]
         status="not_in_workbook" if k not in values else "both_missing" if old=="" and m is None else "atlas_fallback_or_missing_official" if m is None else "match" if old!="" and float(old)==m else "difference"
         rows.append(dict(iso3=r["iso3"],workbook_code=c,series=f,embedded_millions=old,official_workbook_millions=m,status=status))
-    return save("weo-workbook",rows)
+    save("weo-workbook",rows)
+    return all(r["status"] in ("match","both_missing") for r in rows)
 
 if __name__=="__main__":
-    p=argparse.ArgumentParser();p.add_argument("source",choices=["wdi","weo","weo-workbook","un-total","un-age"]);a=p.parse_args()
-    try: ok={"wdi":wdi,"weo":weo,"weo-workbook":weo_workbook,"un-total":un_total,"un-age":un_age}[a.source]()
+    p=argparse.ArgumentParser();p.add_argument("source",choices=["wdi","weo","weo-workbook","un-total","un-age"]);p.add_argument("--workbook",type=Path,help="Locally obtained original October 2026 IMF workbook");a=p.parse_args()
+    try: ok=weo_workbook(a.workbook) if a.source=="weo-workbook" and a.workbook else {"wdi":wdi,"weo":weo,"weo-workbook":weo_workbook,"un-total":un_total,"un-age":un_age}[a.source]()
     finally: (OUT/(a.source+"-provenance.json")).write_text(json.dumps(META,indent=2))
     if not ok:raise SystemExit("Publisher comparison contains differences; see artifact. No Atlas inputs were changed.")

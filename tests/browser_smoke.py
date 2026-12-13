@@ -36,6 +36,10 @@ def run(engine, width, height, fixture=None, base_url=None):
         assert page.locator("#storyTrajectory svg").count()==1
         page.locator("#story [data-mode=share]").click()
         page.locator("#story [data-mode=rank]").click()
+        history_button=page.locator("#storyBars button[data-code='USA']")
+        history_button.focus()
+        page.keyboard.press("Enter")
+        assert page.evaluate("document.activeElement.dataset.code")=="USA","History bar lost focus"
         page.select_option("#storyCountry","USA")
         assert "United States" in page.locator("#storyCountryTitle").inner_text()
         page.select_option("#storyNomOrder","ppp")
@@ -50,6 +54,13 @@ def run(engine, width, height, fixture=None, base_url=None):
         assert page.locator("#storyTech svg").count()==1
         page.locator("#legacyAtlas").evaluate("(el)=>el.open=true")
         assert page.locator("#r13rows tr").count()==50
+        for selector in (".rcdata",".r12table",".r15scroll",".hscroll",".backtable"):
+            region=page.locator(selector).first
+            assert region.get_attribute("tabindex")=="0"
+            region.focus()
+            assert region.evaluate("(e)=>e===document.activeElement"),selector
+        assert page.locator(".switches").get_attribute("role")=="group"
+        assert "No observations loaded" in page.locator("#lonNmcRows").inner_text()
         if fixture:
             page.locator("#sourceTools").evaluate("(el)=>el.open=true")
             page.locator("#mirrorFile").set_input_files({"name":fixture.name,"mimeType":"text/csv","buffer":fixture.read_bytes()})
