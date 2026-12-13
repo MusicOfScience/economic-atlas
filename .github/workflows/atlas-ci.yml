@@ -7,6 +7,8 @@ on:
       - 'tests/**'
       - '.github/workflows/atlas-ci.yml'
       - 'research/**'
+      - 'release/**'
+      - 'docs/DEVICE-ACCEPTANCE.md'
   pull_request:
   workflow_dispatch:
 permissions:
@@ -53,3 +55,21 @@ jobs:
           name: verified-maddison-fixture
           path: ${{ runner.temp }}/atlas-fixture
       - run: python tests/browser_smoke.py --engine ${{ matrix.engine }} --fixture "$RUNNER_TEMP/atlas-fixture/maddison-original.csv"
+
+  package-preview:
+    needs: [data, browser]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python release/package_preview.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: economic-atlas-private-preview
+          path: private-preview/
+          retention-days: 14

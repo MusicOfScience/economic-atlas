@@ -8,6 +8,8 @@ An interactive, visual-first observatory of the changing distribution of economi
 
 Open `index.html` in a modern browser, or serve this repository as a static site. The application embeds its principal data and research modules; remote source-import functions may require internet access. No build step is required.
 
+For a private device test, download the `economic-atlas-private-preview` artifact from a successful [Atlas release checks run](https://github.com/MusicOfScience/economic-atlas/actions). The [device acceptance checklist](docs/DEVICE-ACCEPTANCE.md) includes Mac and local iPhone testing. The preview is not a public deployment or v1.0 certification.
+
 ## Scope
 
 - Historical annual top-50 GDP rankings and magnitudes, 1951–2025.
