@@ -22,6 +22,19 @@ def run(engine, width, height, fixture=None, base_url=None):
         assert "India" in page.locator("#storyFutureComparison").inner_text()
         assert "Common growth: China > United States > India" in page.locator("#storyFutureComparison").inner_text()
         assert "Moderated momentum: China > India > United States" in page.locator("#storyFutureComparison").inner_text()
+        with (ROOT/"data/economic-atlas-working-age-scenarios.csv").open() as f:
+            dem_expected={r["iso3"]:r for r in csv.DictReader(f)}
+        for code in ("CHN","JPN","USA","IND","AUS","NGA"):
+            r=dem_expected[code]
+            label=page.locator(f"#storyDemBars [data-code={code}]").inner_text()
+            for v in (float(r["population_change_pct"]),float(r["waChange"])):
+                expected=("+" if v>0 else "−" if v<0 else "")+f"{abs(v):.1f}%"
+                assert expected in label,(code,label,expected)
+        for code in ("CHN","USA","IND","JPN","NGA"):
+            r=dem_expected[code]
+            cells=page.locator(f"#storyDemRank tr[data-code={code}] td").all_inner_texts()
+            assert cells==["#"+r["working_age_0pct_rank"],"#"+r["working_age_2pct_rank"]],(code,cells)
+        assert "counterexample" in page.locator("#storyDemRankInsight").inner_text()
         for y in range(1951,2026):
             page.select_option("#storyJump",str(y))
             assert page.locator("#storyYearBig").inner_text()==str(y)
