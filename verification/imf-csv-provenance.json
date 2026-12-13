@@ -1,0 +1,21 @@
+{
+  "original_filename": "dataset_2026-12-13T07_09_34.873232905Z_DEFAULT_INTEGRATION_IMF.RES_WEO_9.0.0.csv",
+  "source": "User-supplied IMF WEO dataset portal CSV export",
+  "dataset": "IMF.RES:WEO(9.0.0)",
+  "publication_date": "2026-10-13T02:00:00Z",
+  "original_sha256": "f06c2f17a48e8166b30ca75b33c5aa532c6b824e298c2af97966252c8639a351",
+  "original_bytes": 8502418,
+  "original_rows": 8202,
+  "source_series_rows": 419,
+  "source_economies": 197,
+  "excluded": [
+    "ERI",
+    "SYR"
+  ],
+  "extract_sha256": "4a87b4b6933272d46043381bd36fddfa0824ebaa37f535808e98b9b09b4e1a4e",
+  "extract_git_blob": "8c555ecd6b7ba9f8b733e3a7cefdf17fd827673c",
+  "matches": 572,
+  "confirmed_fallbacks": 8,
+  "confirmed_missing": 5,
+  "limitation": "CSV export, not original XLSX workbook. Publication metadata checked; no independent cryptographic publisher signature. Original full export retained by user, not uploaded to repository; only required fields committed."
+}

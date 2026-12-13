@@ -20,7 +20,7 @@ For a private device test, download the `economic-atlas-private-preview` artifac
 
 ## Data interpretation
 
-The 1951–2022 Maddison series uses constant 2011 international dollars and reconstructed territories; 2023–2025 World Bank-derived observations use current international dollars and different coverage. These are not a seamless monetary series. Contemporary IMF-derived snapshots and scenario assumptions require further source reconciliation. Conditional scenarios are not calibrated forecasts. Missing observations are not zero.
+The 1951–2022 Maddison series uses constant 2011 international dollars and reconstructed territories; 2023–2025 World Bank-derived observations use current international dollars and different coverage. These are not a seamless monetary series. Contemporary GDP values are reconciled to the supplied October 2026 IMF CSV: 572 requested-year values, 8 confirmed 2025 fallbacks and 5 confirmed missing 2031 values. Conditional scenario assumptions are not forecasts. See verification/imf-csv-provenance.json. Conditional scenarios are not calibrated forecasts. Missing observations are not zero.
 
 ## v1.0 acceptance gates
 

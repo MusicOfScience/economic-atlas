@@ -16,7 +16,7 @@ manifest={
     "application_sha256":hashlib.sha256(app).hexdigest(),
     "application_bytes":len(app),
     "scope":"Private device acceptance preview only",
-    "remaining":["IMF workbook reconciliation","manual accessibility review","real-device Safari","protected hosting"],
+    "remaining":["manual accessibility review","real-device Safari","protected hosting"],
 }
 items={
     "index.html":app,

@@ -64,6 +64,8 @@ def static_audit():
             for i,(code,value) in enumerate(result,1):
                 check(math.isclose(float(ref[code][f"{mode}_{k}pct_2050_bn"]),value,rel_tol=1e-12),f"Scenario {code} {mode} {k}")
                 check(int(ref[code][f"{mode}_{k}pct_rank"])==i,f"Scenario rank {code} {mode} {k}")
+    import runpy
+    runpy.run_path(str(ROOT / 'verification/imf_csv_audit.py'))['audit']()
     print("PASS: 75 years, 3,750 rows, embedded JSON, WEO comparisons, 360 age inputs and 1,440 scenario values/ranks.")
 def raw_blob(url,expected):
     with urllib.request.urlopen(url,timeout=90) as f:
