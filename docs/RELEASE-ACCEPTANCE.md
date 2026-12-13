@@ -5,7 +5,8 @@ Feature freeze. Active application: Visual RC2. No new scientific modules.
 ## Verified during repository audit
 - All 3,750 historical CSV rows match the embedded story data.
 - Fresh retrieval of Maddison blob 20f183dfe47ab9205a3d21c0356b42514277ece1: all 11,460 qualifying source rows; all 3,600 top-50 GDP values, ranks and coverage counts match the committed CSV. This was recalculated in the connected environment, not an independent local Python run.
-- The active application is unchanged.
+- Fresh retrieval of WDI mirror blob fd2ead1af4f58f01c11e0e673156ebccf6514ba8: all 150 top-50 rankings and rounded GDP values match. Coverage: 197, 195 and 185 positive nonaggregate economy observations in 2023, 2024 and 2025. Official WDI extract remains outstanding.
+- The active application is unchanged (Git blob ed5d3ed8a9d238bf99fda4ad0bf0fc48b8ab6422). A local run on those exact bytes passed offline Chromium regression at 1440×1000 and 390×844, exercising all 75 years, top-50 toggle, keyboard year navigation, rank/GDP/share views, country selection, nominal/PPP view, three future scenario rules, geopolitical view and archive; no page errors or horizontal overflow. Annual changes were dispatched programmatically for speed. No local WebKit executable was available.
 
 ## Automated tests
 Run `python tests/data_audit.py` for embedded-data regression. Run with `--source` to independently verify the raw Maddison mirror bytes and reproduce the panel. Install Playwright 1.51.0 and the respective browsers to run `python tests/browser_smoke.py --engine chromium` or `--engine webkit`. The workflow runs these checks on pushes and PRs; manual dispatch can enable source verification. Initial CI execution is not yet certified. Linux WebKit is a useful engine check, not certification of physical iOS Safari.
