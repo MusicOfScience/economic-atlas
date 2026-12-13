@@ -1,0 +1,33 @@
+# The Economic Atlas
+
+An interactive, visual-first observatory of the changing distribution of economic resources, 1951–2025, with conditional scenarios to 2050 and evidence on geopolitical power.
+
+**Current status: Visual RC2 — release candidate, not production-ready v1.0.**
+
+## Run locally
+
+Open `index.html` in a modern browser, or serve this repository as a static site. The application embeds its principal data and research modules; remote source-import functions may require internet access. No build step is required.
+
+## Scope
+
+- Historical annual top-50 GDP rankings and magnitudes, 1951–2025.
+- Contemporary nominal and purchasing-power-parity comparisons.
+- Adjustable conditional economic scenarios to 2050.
+- Separate financial, technological, institutional, military and supply-chain indicators, not a composite geopolitical power score.
+- Research evidence, source descriptions and supporting tables.
+
+## Data interpretation
+
+The 1951–2022 Maddison series uses constant 2011 international dollars and reconstructed territories; 2023–2025 World Bank-derived observations use current international dollars and different coverage. These are not a seamless monetary series. Contemporary IMF-derived snapshots and scenario assumptions require further source reconciliation. Conditional scenarios are not calibrated forecasts. Missing observations are not zero.
+
+## v1.0 acceptance gates
+
+- Independent source and calculation reconciliation.
+- Release-wide regression testing, including actual data imports and exports, keyboard accessibility and Safari/WebKit compatibility.
+- Versioned source manifest and final release documentation.
+
+Feature freeze remains in effect. Research extensions are deferred until after release.
+
+## Repository
+
+Private development repository. No public deployment or software license is implied by this initial commit.
