@@ -90,8 +90,51 @@ def un_age():
             o=float(r[key])
             rows.append(dict(iso3=r["iso3"],metric=key,embedded_percent=o,official_percent=v,status="missing" if v is None else "match" if abs(o-v)<=.00500001 else "difference"))
     return save("un-working-age",rows)
+
+def weo_workbook():
+    # Exact October 2026 vintage, not the continuously updated DataMapper endpoint.
+    from openpyxl import load_workbook
+    url="https://data.imf.org/-/media/iData/External-Storage/Documents/0FA3DC49A04D446E9D69DBEB29979E1C/en/WEOOct2026all.xlsx"
+    raw=get(url)
+    expected="2aa4f70a05931197b41ed7e0202dc56eee8d816858ac14521e4f8f5dbc38696c"
+    META[-1]["independent_workbook_sha256"]=expected
+    META[-1]["matches_independent_workbook_hash"]=hashlib.sha256(raw).hexdigest()==expected
+    if not META[-1]["matches_independent_workbook_hash"]:
+        raise ValueError("Workbook bytes differ from independently documented October 2026 version; investigate revision")
+    wb=load_workbook(io.BytesIO(raw),read_only=True,data_only=True)
+    ws=wb["Countries"]
+    it=iter(ws.values)
+    for row in it:
+        fields=[str(x).strip() if x is not None else "" for x in row]
+        if {"COUNTRY.ID","INDICATOR.ID","SCALE","2026","2031"}.issubset(fields):break
+    else: raise ValueError("IMF workbook header not recognised")
+    ix={k:fields.index(k) for k in ("COUNTRY.ID","INDICATOR.ID","SCALE","2026","2031")}
+    values={}
+    for row in it:
+        if len(row)<=max(ix.values()):continue
+        c,key=row[ix["COUNTRY.ID"]],row[ix["INDICATOR.ID"]]
+        if key not in ("PPPGDP","NGDPD"):continue
+        if row[ix["SCALE"]]!="Billions":raise ValueError(f"Unexpected unit scale {c} {key}")
+        for y in ("2026","2031"):
+            x=row[ix[y]]
+            k=(c,key,y)
+            if k in values:raise ValueError(f"Duplicate workbook observation {k}")
+            values[k]=float(x)*1000 if isinstance(x,(int,float)) and math.isfinite(x) else None
+    wb.close()
+    if len(values)<750:raise ValueError(f"Incomplete country workbook: {len(values)} fields")
+    rows=[]
+    aliases={"PSE":"WBG","XKX":"KOS"}
+    for r in read("atlas-weo-reconciliation.csv"):
+        f=r["series"];key="NGDPD" if f.startswith("nominal") else "PPPGDP";year=f[-4:]
+        c=aliases.get(r["iso3"],r["iso3"]);k=(c,key,year)
+        x=values.get(k);m=None if x is None else math.floor(x+0.5)
+        old=r["embedded_millions"]
+        status="not_in_workbook" if k not in values else "both_missing" if old=="" and m is None else "atlas_fallback_or_missing_official" if m is None else "match" if old!="" and float(old)==m else "difference"
+        rows.append(dict(iso3=r["iso3"],workbook_code=c,series=f,embedded_millions=old,official_workbook_millions=m,status=status))
+    return save("weo-workbook",rows)
+
 if __name__=="__main__":
-    p=argparse.ArgumentParser();p.add_argument("source",choices=["wdi","weo","un-total","un-age"]);a=p.parse_args()
-    try: ok={"wdi":wdi,"weo":weo,"un-total":un_total,"un-age":un_age}[a.source]()
+    p=argparse.ArgumentParser();p.add_argument("source",choices=["wdi","weo","weo-workbook","un-total","un-age"]);a=p.parse_args()
+    try: ok={"wdi":wdi,"weo":weo,"weo-workbook":weo_workbook,"un-total":un_total,"un-age":un_age}[a.source]()
     finally: (OUT/(a.source+"-provenance.json")).write_text(json.dumps(META,indent=2))
     if not ok:raise SystemExit("Publisher comparison contains differences; see artifact. No Atlas inputs were changed.")
