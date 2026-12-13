@@ -83,6 +83,17 @@ def run(engine, width, height, fixture=None, base_url=None):
             page.wait_for_function("document.getElementById('status').textContent.includes('Mirror import failed')")
             assert page.evaluate("window.atlasTest.sources.mpd.rows.length")==11460
             print(f"PASS: {engine} {width}x{height}, pinned full Maddison import, 3,600 rank/value comparisons, 11,460-row export and invalid-file retention.")
+        page.select_option("#wCountry","COG")
+        page.locator("#wYear").fill("2050")
+        data=page.evaluate("JSON.parse(document.getElementById('workingData').textContent)")
+        result=page.evaluate("window.atlasWorkingAgeRank(2050,2,1.5,'COG',0,0,'working_age')")
+        with (ROOT/"data/economic-atlas-working-age-scenarios.csv").open() as f:
+            expected={r["iso3"]:r for r in csv.DictReader(f)}
+        assert len(result)==180
+        for r in result:
+            assert math.isclose(r["v"],float(expected[r["iso3"]]["working_age_2pct_2050_bn"]),rel_tol=1e-12)
+            assert r["rank"]==int(expected[r["iso3"]]["working_age_2pct_rank"])
+        print(f"PASS: {engine} {width}x{height}, official UN working-age scenario values and ranks.")
         page.locator("#legacyAtlas").evaluate("(el)=>el.open=false")
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),"Horizontal overflow"
         assert not errors,errors

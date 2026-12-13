@@ -1,0 +1,11 @@
+{
+  "source": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_PopulationByAge5GroupSex_Medium.csv.gz",
+  "source_sha256": "a04d7d1486a5eb2832cc812d599448f0a71e8ac9e1e7e6fa4066673d6a2487cd",
+  "bytes": 29948947,
+  "retrieved_utc": "2026-12-13T06:40:36.270252+00:00",
+  "last_modified": "Fri, 13 Dec 2024 19:11:50 GMT",
+  "audit_csv_sha256": "c7bb3a8b0e35f8f8ea6268098539a88b191b4c0d627a57cc949d48cd4925cadc",
+  "run": 49077835313,
+  "precision_pp": 0.01,
+  "method": "Sum PopTotal for age groups 15–64; divide by all-age PopTotal for 2026 share; compute percent change in 15–64 population 2026 to 2050. Matched sample unchanged."
+}

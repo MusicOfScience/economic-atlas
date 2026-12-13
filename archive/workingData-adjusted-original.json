@@ -1,0 +1,1802 @@
+[
+  {
+    "iso3": "CHN",
+    "economy": "China",
+    "ppp_2026_bn": 44554.951,
+    "published_rank_2026": 1,
+    "pop26": 1412.914,
+    "pop50": 1260.289,
+    "share": 69.9,
+    "waChange": -23.9
+  },
+  {
+    "iso3": "USA",
+    "economy": "United States",
+    "ppp_2026_bn": 32642.373,
+    "published_rank_2026": 2,
+    "pop26": 349.035,
+    "pop50": 380.847,
+    "share": 64.4,
+    "waChange": 3.6
+  },
+  {
+    "iso3": "IND",
+    "economy": "India",
+    "ppp_2026_bn": 19192.617,
+    "published_rank_2026": 3,
+    "pop26": 1476.626,
+    "pop50": 1679.589,
+    "share": 68.5,
+    "waChange": 12.6
+  },
+  {
+    "iso3": "RUS",
+    "economy": "Russia",
+    "ppp_2026_bn": 7542.897,
+    "published_rank_2026": 4,
+    "pop26": 143.394,
+    "pop50": 136.133,
+    "share": 65,
+    "waChange": -11.2
+  },
+  {
+    "iso3": "JPN",
+    "economy": "Japan",
+    "ppp_2026_bn": 7324.055,
+    "published_rank_2026": 5,
+    "pop26": 122.428,
+    "pop50": 105.123,
+    "share": 58.8,
+    "waChange": -25
+  },
+  {
+    "iso3": "DEU",
+    "economy": "Germany",
+    "ppp_2026_bn": 6550.995,
+    "published_rank_2026": 6,
+    "pop26": 83.644,
+    "pop50": 78.295,
+    "share": 62.1,
+    "waChange": -14.6
+  },
+  {
+    "iso3": "IDN",
+    "economy": "Indonesia",
+    "ppp_2026_bn": 5483.042,
+    "published_rank_2026": 7,
+    "pop26": 287.887,
+    "pop50": 320.713,
+    "share": 68.3,
+    "waChange": 7.6
+  },
+  {
+    "iso3": "BRA",
+    "economy": "Brazil",
+    "ppp_2026_bn": 5266.506,
+    "published_rank_2026": 8,
+    "pop26": 213.563,
+    "pop50": 217.489,
+    "share": 69.1,
+    "waChange": -6.8
+  },
+  {
+    "iso3": "GBR",
+    "economy": "United Kingdom",
+    "ppp_2026_bn": 4783.102,
+    "published_rank_2026": 9,
+    "pop26": 69.932,
+    "pop50": 75.505,
+    "share": 63.3,
+    "waChange": 3.1
+  },
+  {
+    "iso3": "FRA",
+    "economy": "France",
+    "ppp_2026_bn": 4756.403,
+    "published_rank_2026": 10,
+    "pop26": 66.746,
+    "pop50": 68.22,
+    "share": 61.2,
+    "waChange": -4.9
+  },
+  {
+    "iso3": "TUR",
+    "economy": "Türkiye",
+    "ppp_2026_bn": 4025.804,
+    "published_rank_2026": 11,
+    "pop26": 87.926,
+    "pop50": 91.258,
+    "share": 68.5,
+    "waChange": -4.1
+  },
+  {
+    "iso3": "ITA",
+    "economy": "Italy",
+    "ppp_2026_bn": 3898.99,
+    "published_rank_2026": 12,
+    "pop26": 58.926,
+    "pop50": 51.891,
+    "share": 63.1,
+    "waChange": -26.9
+  },
+  {
+    "iso3": "KOR",
+    "economy": "South Korea",
+    "ppp_2026_bn": 3625.973,
+    "published_rank_2026": 13,
+    "pop26": 51.6,
+    "pop50": 45.143,
+    "share": 69.1,
+    "waChange": -33
+  },
+  {
+    "iso3": "MEX",
+    "economy": "Mexico",
+    "ppp_2026_bn": 3594.397,
+    "published_rank_2026": 14,
+    "pop26": 132.998,
+    "pop50": 148.946,
+    "share": 67.5,
+    "waChange": 9.3
+  },
+  {
+    "iso3": "ESP",
+    "economy": "Spain",
+    "ppp_2026_bn": 3001.678,
+    "published_rank_2026": 15,
+    "pop26": 47.851,
+    "pop50": 44.929,
+    "share": 65.6,
+    "waChange": -24.7
+  },
+  {
+    "iso3": "CAN",
+    "economy": "Canada",
+    "ppp_2026_bn": 2915.715,
+    "published_rank_2026": 16,
+    "pop26": 40.468,
+    "pop50": 45.622,
+    "share": 64.6,
+    "waChange": 6.6
+  },
+  {
+    "iso3": "SAU",
+    "economy": "Saudi Arabia",
+    "ppp_2026_bn": 2728.584,
+    "published_rank_2026": 17,
+    "pop26": 35.166,
+    "pop50": 47.694,
+    "share": 73.4,
+    "waChange": 33.2
+  },
+  {
+    "iso3": "EGY",
+    "economy": "Egypt",
+    "ppp_2026_bn": 2600.028,
+    "published_rank_2026": 18,
+    "pop26": 120.101,
+    "pop50": 161.63,
+    "share": 63.3,
+    "waChange": 39.8
+  },
+  {
+    "iso3": "NGA",
+    "economy": "Nigeria",
+    "ppp_2026_bn": 2438.18,
+    "published_rank_2026": 19,
+    "pop26": 242.432,
+    "pop50": 359.186,
+    "share": 56.6,
+    "waChange": 69.2
+  },
+  {
+    "iso3": "TWN",
+    "economy": "Taiwan",
+    "ppp_2026_bn": 2406.687,
+    "published_rank_2026": 20,
+    "pop26": 23.011,
+    "pop50": 19.435,
+    "share": 68.1,
+    "waChange": -33.7
+  },
+  {
+    "iso3": "POL",
+    "economy": "Poland",
+    "ppp_2026_bn": 2181.83,
+    "published_rank_2026": 21,
+    "pop26": 37.843,
+    "pop50": 32.814,
+    "share": 64.7,
+    "waChange": -23.4
+  },
+  {
+    "iso3": "AUS",
+    "economy": "Australia",
+    "ppp_2026_bn": 2106.908,
+    "published_rank_2026": 22,
+    "pop26": 27.227,
+    "pop50": 32.507,
+    "share": 64.1,
+    "waChange": 12.9
+  },
+  {
+    "iso3": "VNM",
+    "economy": "Vietnam",
+    "ppp_2026_bn": 2058.905,
+    "published_rank_2026": 23,
+    "pop26": 102.177,
+    "pop50": 110.009,
+    "share": 67.6,
+    "waChange": 1
+  },
+  {
+    "iso3": "THA",
+    "economy": "Thailand",
+    "ppp_2026_bn": 1983.943,
+    "published_rank_2026": 24,
+    "pop26": 71.56,
+    "pop50": 66.383,
+    "share": 69.4,
+    "waChange": -20.9
+  },
+  {
+    "iso3": "BGD",
+    "economy": "Bangladesh",
+    "ppp_2026_bn": 1909.362,
+    "published_rank_2026": 25,
+    "pop26": 177.818,
+    "pop50": 214.709,
+    "share": 65.8,
+    "waChange": 23.7
+  },
+  {
+    "iso3": "PAK",
+    "economy": "Pakistan",
+    "ppp_2026_bn": 1806.861,
+    "published_rank_2026": 26,
+    "pop26": 259.3,
+    "pop50": 371.864,
+    "share": 59.6,
+    "waChange": 55.9
+  },
+  {
+    "iso3": "IRN",
+    "economy": "Iran",
+    "ppp_2026_bn": 1772.668,
+    "published_rank_2026": 27,
+    "pop26": 93.168,
+    "pop50": 101.862,
+    "share": 69.4,
+    "waChange": -0.6
+  },
+  {
+    "iso3": "MYS",
+    "economy": "Malaysia",
+    "ppp_2026_bn": 1624.495,
+    "published_rank_2026": 28,
+    "pop26": 36.385,
+    "pop50": 44.29,
+    "share": 70.7,
+    "waChange": 16
+  },
+  {
+    "iso3": "NLD",
+    "economy": "Netherlands",
+    "ppp_2026_bn": 1599.125,
+    "published_rank_2026": 29,
+    "pop26": 18.449,
+    "pop50": 18.958,
+    "share": 64.1,
+    "waChange": -3.6
+  },
+  {
+    "iso3": "ARG",
+    "economy": "Argentina",
+    "ppp_2026_bn": 1577.46,
+    "published_rank_2026": 30,
+    "pop26": 46.004,
+    "pop50": 48.309,
+    "share": 66.5,
+    "waChange": 2.3
+  },
+  {
+    "iso3": "PHL",
+    "economy": "Philippines",
+    "ppp_2026_bn": 1569.841,
+    "published_rank_2026": 31,
+    "pop26": 117.724,
+    "pop50": 134.373,
+    "share": 67.4,
+    "waChange": 17.6
+  },
+  {
+    "iso3": "COL",
+    "economy": "Colombia",
+    "ppp_2026_bn": 1262.046,
+    "published_rank_2026": 32,
+    "pop26": 53.936,
+    "pop50": 59.385,
+    "share": 69.7,
+    "waChange": 3.1
+  },
+  {
+    "iso3": "SGP",
+    "economy": "Singapore",
+    "ppp_2026_bn": 1082.946,
+    "published_rank_2026": 33,
+    "pop26": 5.906,
+    "pop50": 6.082,
+    "share": 73.8,
+    "waChange": -9.9
+  },
+  {
+    "iso3": "ZAF",
+    "economy": "South Africa",
+    "ppp_2026_bn": 1075.434,
+    "published_rank_2026": 34,
+    "pop26": 65.453,
+    "pop50": 79.177,
+    "share": 67.4,
+    "waChange": 21.1
+  },
+  {
+    "iso3": "KAZ",
+    "economy": "Kazakhstan",
+    "ppp_2026_bn": 996.311,
+    "published_rank_2026": 35,
+    "pop26": 21.084,
+    "pop50": 26.544,
+    "share": 61.8,
+    "waChange": 25.7
+  },
+  {
+    "iso3": "CHE",
+    "economy": "Switzerland",
+    "ppp_2026_bn": 975.753,
+    "published_rank_2026": 36,
+    "pop26": 9.008,
+    "pop50": 9.343,
+    "share": 64.5,
+    "waChange": -8.4
+  },
+  {
+    "iso3": "ARE",
+    "economy": "United Arab Emirates",
+    "ppp_2026_bn": 968.842,
+    "published_rank_2026": 37,
+    "pop26": 11.575,
+    "pop50": 15.367,
+    "share": 82.3,
+    "waChange": 29
+  },
+  {
+    "iso3": "DZA",
+    "economy": "Algeria",
+    "ppp_2026_bn": 947.065,
+    "published_rank_2026": 38,
+    "pop26": 48.028,
+    "pop50": 59.566,
+    "share": 63.4,
+    "waChange": 23.7
+  },
+  {
+    "iso3": "ROU",
+    "economy": "Romania",
+    "ppp_2026_bn": 942.929,
+    "published_rank_2026": 39,
+    "pop26": 18.801,
+    "pop50": 16.027,
+    "share": 64.3,
+    "waChange": -23.2
+  },
+  {
+    "iso3": "BEL",
+    "economy": "Belgium",
+    "ppp_2026_bn": 941.29,
+    "published_rank_2026": 40,
+    "pop26": 11.775,
+    "pop50": 11.871,
+    "share": 63.3,
+    "waChange": -7
+  },
+  {
+    "iso3": "SWE",
+    "economy": "Sweden",
+    "ppp_2026_bn": 844.411,
+    "published_rank_2026": 41,
+    "pop26": 10.701,
+    "pop50": 11.31,
+    "share": 62.4,
+    "waChange": 1.7
+  },
+  {
+    "iso3": "IRL",
+    "economy": "Ireland",
+    "ppp_2026_bn": 831.069,
+    "published_rank_2026": 42,
+    "pop26": 5.357,
+    "pop50": 5.97,
+    "share": 65.8,
+    "waChange": -0.8
+  },
+  {
+    "iso3": "CHL",
+    "economy": "Chile",
+    "ppp_2026_bn": 745.751,
+    "published_rank_2026": 43,
+    "pop26": 19.946,
+    "pop50": 20.32,
+    "share": 68.8,
+    "waChange": -7.8
+  },
+  {
+    "iso3": "AUT",
+    "economy": "Austria",
+    "ppp_2026_bn": 725.583,
+    "published_rank_2026": 44,
+    "pop26": 9.107,
+    "pop50": 8.724,
+    "share": 64.6,
+    "waChange": -15.2
+  },
+  {
+    "iso3": "UKR",
+    "economy": "Ukraine",
+    "ppp_2026_bn": 720.723,
+    "published_rank_2026": 45,
+    "pop26": 39.536,
+    "pop50": 31.99,
+    "share": 67.5,
+    "waChange": -26.6
+  },
+  {
+    "iso3": "PER",
+    "economy": "Peru",
+    "ppp_2026_bn": 703.327,
+    "published_rank_2026": 46,
+    "pop26": 34.922,
+    "pop50": 40.584,
+    "share": 67,
+    "waChange": 12.9
+  },
+  {
+    "iso3": "CZE",
+    "economy": "Czechia",
+    "ppp_2026_bn": 692.166,
+    "published_rank_2026": 47,
+    "pop26": 10.528,
+    "pop50": 9.826,
+    "share": 63.7,
+    "waChange": -17.1
+  },
+  {
+    "iso3": "NOR",
+    "economy": "Norway",
+    "ppp_2026_bn": 657.258,
+    "published_rank_2026": 48,
+    "pop26": 5.653,
+    "pop50": 5.9,
+    "share": 65,
+    "waChange": -4.4
+  },
+  {
+    "iso3": "ISR",
+    "economy": "Israel",
+    "ppp_2026_bn": 619.724,
+    "published_rank_2026": 50,
+    "pop26": 9.648,
+    "pop50": 13.093,
+    "share": 60.2,
+    "waChange": 37.1
+  },
+  {
+    "iso3": "IRQ",
+    "economy": "Iraq",
+    "ppp_2026_bn": 606.636,
+    "published_rank_2026": 51,
+    "pop26": 48.007,
+    "pop50": 71.929,
+    "share": 60.8,
+    "waChange": 61.2
+  },
+  {
+    "iso3": "PRT",
+    "economy": "Portugal",
+    "ppp_2026_bn": 570.956,
+    "published_rank_2026": 52,
+    "pop26": 10.395,
+    "pop50": 9.77,
+    "share": 62.2,
+    "waChange": -19.1
+  },
+  {
+    "iso3": "UZB",
+    "economy": "Uzbekistan",
+    "ppp_2026_bn": 561.582,
+    "published_rank_2026": 53,
+    "pop26": 37.724,
+    "pop50": 52.211,
+    "share": 62.4,
+    "waChange": 40.2
+  },
+  {
+    "iso3": "ETH",
+    "economy": "Ethiopia",
+    "ppp_2026_bn": 561.348,
+    "published_rank_2026": 54,
+    "pop26": 138.902,
+    "pop50": 225.022,
+    "share": 58,
+    "waChange": 80.9
+  },
+  {
+    "iso3": "DNK",
+    "economy": "Denmark",
+    "ppp_2026_bn": 560.707,
+    "published_rank_2026": 55,
+    "pop26": 6.024,
+    "pop50": 6.125,
+    "share": 63.2,
+    "waChange": -3.5
+  },
+  {
+    "iso3": "GRC",
+    "economy": "Greece",
+    "ppp_2026_bn": 490.55,
+    "published_rank_2026": 56,
+    "pop26": 9.897,
+    "pop50": 8.812,
+    "share": 62.7,
+    "waChange": -24.3
+  },
+  {
+    "iso3": "HUN",
+    "economy": "Hungary",
+    "ppp_2026_bn": 486.618,
+    "published_rank_2026": 57,
+    "pop26": 9.586,
+    "pop50": 8.725,
+    "share": 64.4,
+    "waChange": -16.9
+  },
+  {
+    "iso3": "MAR",
+    "economy": "Morocco",
+    "ppp_2026_bn": 472.789,
+    "published_rank_2026": 58,
+    "pop26": 38.762,
+    "pop50": 43.44,
+    "share": 66.4,
+    "waChange": 9.8
+  },
+  {
+    "iso3": "KEN",
+    "economy": "Kenya",
+    "ppp_2026_bn": 436.129,
+    "published_rank_2026": 59,
+    "pop26": 58.636,
+    "pop50": 83.593,
+    "share": 61,
+    "waChange": 55
+  },
+  {
+    "iso3": "AGO",
+    "economy": "Angola",
+    "ppp_2026_bn": 434.764,
+    "published_rank_2026": 60,
+    "pop26": 40.215,
+    "pop50": 74.295,
+    "share": 53.1,
+    "waChange": 109.3
+  },
+  {
+    "iso3": "LKA",
+    "economy": "Sri Lanka",
+    "ppp_2026_bn": 398.953,
+    "published_rank_2026": 61,
+    "pop26": 23.348,
+    "pop50": 24.814,
+    "share": 65.8,
+    "waChange": 1.1
+  },
+  {
+    "iso3": "FIN",
+    "economy": "Finland",
+    "ppp_2026_bn": 395.396,
+    "published_rank_2026": 62,
+    "pop26": 5.622,
+    "pop50": 5.352,
+    "share": 61.5,
+    "waChange": -9
+  },
+  {
+    "iso3": "DOM",
+    "economy": "Dominican Republic",
+    "ppp_2026_bn": 357.746,
+    "published_rank_2026": 63,
+    "pop26": 11.61,
+    "pop50": 12.996,
+    "share": 65.7,
+    "waChange": 12.1
+  },
+  {
+    "iso3": "QAT",
+    "economy": "Qatar",
+    "ppp_2026_bn": 331.217,
+    "published_rank_2026": 64,
+    "pop26": 3.174,
+    "pop50": 4.164,
+    "share": 83.3,
+    "waChange": 25.2
+  },
+  {
+    "iso3": "GHA",
+    "economy": "Ghana",
+    "ppp_2026_bn": 329.911,
+    "published_rank_2026": 65,
+    "pop26": 35.698,
+    "pop50": 50.553,
+    "share": 60.9,
+    "waChange": 49.9
+  },
+  {
+    "iso3": "BLR",
+    "economy": "Belarus",
+    "ppp_2026_bn": 325.565,
+    "published_rank_2026": 66,
+    "pop26": 8.937,
+    "pop50": 7.454,
+    "share": 65.7,
+    "waChange": -23.7
+  },
+  {
+    "iso3": "ECU",
+    "economy": "Ecuador",
+    "ppp_2026_bn": 325.302,
+    "published_rank_2026": 67,
+    "pop26": 18.445,
+    "pop50": 21.337,
+    "share": 67.6,
+    "waChange": 12.9
+  },
+  {
+    "iso3": "TZA",
+    "economy": "Tanzania",
+    "ppp_2026_bn": 322.693,
+    "published_rank_2026": 68,
+    "pop26": 72.564,
+    "pop50": 129.621,
+    "share": 54.7,
+    "waChange": 98.8
+  },
+  {
+    "iso3": "NZL",
+    "economy": "New Zealand",
+    "ppp_2026_bn": 313.675,
+    "published_rank_2026": 69,
+    "pop26": 5.287,
+    "pop50": 5.755,
+    "share": 64.4,
+    "waChange": 3
+  },
+  {
+    "iso3": "GTM",
+    "economy": "Guatemala",
+    "ppp_2026_bn": 305.119,
+    "published_rank_2026": 70,
+    "pop26": 18.968,
+    "pop50": 24.671,
+    "share": 64.2,
+    "waChange": 39.8
+  },
+  {
+    "iso3": "CIV",
+    "economy": "Côte d’Ivoire",
+    "ppp_2026_bn": 294.178,
+    "published_rank_2026": 71,
+    "pop26": 33.494,
+    "pop50": 55.747,
+    "share": 57.1,
+    "waChange": 79.8
+  },
+  {
+    "iso3": "MMR",
+    "economy": "Myanmar",
+    "ppp_2026_bn": 291.559,
+    "published_rank_2026": 72,
+    "pop26": 55.185,
+    "pop50": 58.623,
+    "share": 68.4,
+    "waChange": 5
+  },
+  {
+    "iso3": "BGR",
+    "economy": "Bulgaria",
+    "ppp_2026_bn": 284.116,
+    "published_rank_2026": 73,
+    "pop26": 6.668,
+    "pop50": 5.402,
+    "share": 63.3,
+    "waChange": -27.1
+  },
+  {
+    "iso3": "VEN",
+    "economy": "Venezuela",
+    "ppp_2026_bn": 282.366,
+    "published_rank_2026": 74,
+    "pop26": 28.634,
+    "pop50": 31.095,
+    "share": 65.2,
+    "waChange": 6.9
+  },
+  {
+    "iso3": "AZE",
+    "economy": "Azerbaijan",
+    "ppp_2026_bn": 281.143,
+    "published_rank_2026": 75,
+    "pop26": 10.455,
+    "pop50": 11.225,
+    "share": 69.6,
+    "waChange": 1.4
+  },
+  {
+    "iso3": "SVK",
+    "economy": "Slovakia",
+    "ppp_2026_bn": 269.179,
+    "published_rank_2026": 76,
+    "pop26": 5.451,
+    "pop50": 4.936,
+    "share": 65.2,
+    "waChange": -20.6
+  },
+  {
+    "iso3": "OMN",
+    "economy": "Oman",
+    "ppp_2026_bn": 250.086,
+    "published_rank_2026": 77,
+    "pop26": 5.671,
+    "pop50": 7.827,
+    "share": 73.1,
+    "waChange": 40.1
+  },
+  {
+    "iso3": "KWT",
+    "economy": "Kuwait",
+    "ppp_2026_bn": 236.414,
+    "published_rank_2026": 78,
+    "pop26": 5.103,
+    "pop50": 6.368,
+    "share": 78.9,
+    "waChange": 20.1
+  },
+  {
+    "iso3": "COD",
+    "economy": "DR Congo",
+    "ppp_2026_bn": 235.277,
+    "published_rank_2026": 79,
+    "pop26": 116.452,
+    "pop50": 218.246,
+    "share": 51,
+    "waChange": 117.9
+  },
+  {
+    "iso3": "SRB",
+    "economy": "Serbia",
+    "ppp_2026_bn": 228.475,
+    "published_rank_2026": 80,
+    "pop26": 6.642,
+    "pop50": 5.533,
+    "share": 62.5,
+    "waChange": -22.8
+  },
+  {
+    "iso3": "PAN",
+    "economy": "Panama",
+    "ppp_2026_bn": 217.782,
+    "published_rank_2026": 81,
+    "pop26": 4.626,
+    "pop50": 5.631,
+    "share": 65.8,
+    "waChange": 17.1
+  },
+  {
+    "iso3": "HRV",
+    "economy": "Croatia",
+    "ppp_2026_bn": 211.61,
+    "published_rank_2026": 82,
+    "pop26": 3.822,
+    "pop50": 3.234,
+    "share": 62.6,
+    "waChange": -23.4
+  },
+  {
+    "iso3": "UGA",
+    "economy": "Uganda",
+    "ppp_2026_bn": 206.676,
+    "published_rank_2026": 83,
+    "pop26": 52.761,
+    "pop50": 85.431,
+    "share": 54.9,
+    "waChange": 91.6
+  },
+  {
+    "iso3": "TUN",
+    "economy": "Tunisia",
+    "ppp_2026_bn": 198.912,
+    "published_rank_2026": 84,
+    "pop26": 12.415,
+    "pop50": 13.145,
+    "share": 66.5,
+    "waChange": 0.4
+  },
+  {
+    "iso3": "NPL",
+    "economy": "Nepal",
+    "ppp_2026_bn": 195.832,
+    "published_rank_2026": 85,
+    "pop26": 29.629,
+    "pop50": 34.642,
+    "share": 65.5,
+    "waChange": 23.9
+  },
+  {
+    "iso3": "CRI",
+    "economy": "Costa Rica",
+    "ppp_2026_bn": 185.286,
+    "published_rank_2026": 86,
+    "pop26": 5.175,
+    "pop50": 5.354,
+    "share": 68.9,
+    "waChange": -6.1
+  },
+  {
+    "iso3": "CMR",
+    "economy": "Cameroon",
+    "ppp_2026_bn": 184.92,
+    "published_rank_2026": 87,
+    "pop26": 30.641,
+    "pop50": 51.096,
+    "share": 56.2,
+    "waChange": 85.5
+  },
+  {
+    "iso3": "LTU",
+    "economy": "Lithuania",
+    "ppp_2026_bn": 177.443,
+    "published_rank_2026": 88,
+    "pop26": 2.797,
+    "pop50": 2.259,
+    "share": 64.6,
+    "waChange": -24.6
+  },
+  {
+    "iso3": "TKM",
+    "economy": "Turkmenistan",
+    "ppp_2026_bn": 164.78,
+    "published_rank_2026": 90,
+    "pop26": 7.737,
+    "pop50": 9.64,
+    "share": 64,
+    "waChange": 29.8
+  },
+  {
+    "iso3": "BOL",
+    "economy": "Bolivia",
+    "ppp_2026_bn": 162.373,
+    "published_rank_2026": 91,
+    "pop26": 12.749,
+    "pop50": 16.11,
+    "share": 64.9,
+    "waChange": 31.5
+  },
+  {
+    "iso3": "KHM",
+    "economy": "Cambodia",
+    "ppp_2026_bn": 160.111,
+    "published_rank_2026": 92,
+    "pop26": 18.051,
+    "pop50": 21.931,
+    "share": 64.2,
+    "waChange": 24.9
+  },
+  {
+    "iso3": "JOR",
+    "economy": "Jordan",
+    "ppp_2026_bn": 154.467,
+    "published_rank_2026": 93,
+    "pop26": 11.59,
+    "pop50": 16.367,
+    "share": 65.2,
+    "waChange": 41.9
+  },
+  {
+    "iso3": "PRY",
+    "economy": "Paraguay",
+    "ppp_2026_bn": 152.86,
+    "published_rank_2026": 94,
+    "pop26": 7.095,
+    "pop50": 8.64,
+    "share": 64.9,
+    "waChange": 24.7
+  },
+  {
+    "iso3": "ZWE",
+    "economy": "Zimbabwe",
+    "ppp_2026_bn": 150.672,
+    "published_rank_2026": 95,
+    "pop26": 17.274,
+    "pop50": 25.866,
+    "share": 56.5,
+    "waChange": 66.8
+  },
+  {
+    "iso3": "LBY",
+    "economy": "Libya",
+    "ppp_2026_bn": 137.324,
+    "published_rank_2026": 96,
+    "pop26": 7.54,
+    "pop50": 9.261,
+    "share": 68.2,
+    "waChange": 16.7
+  },
+  {
+    "iso3": "URY",
+    "economy": "Uruguay",
+    "ppp_2026_bn": 135.773,
+    "published_rank_2026": 97,
+    "pop26": 3.383,
+    "pop50": 3.254,
+    "share": 65.9,
+    "waChange": -8
+  },
+  {
+    "iso3": "SDN",
+    "economy": "Sudan",
+    "ppp_2026_bn": 133.237,
+    "published_rank_2026": 98,
+    "pop26": 53.283,
+    "pop50": 85.206,
+    "share": 56.6,
+    "waChange": 79.4
+  },
+  {
+    "iso3": "SVN",
+    "economy": "Slovenia",
+    "ppp_2026_bn": 132.894,
+    "published_rank_2026": 99,
+    "pop26": 2.115,
+    "pop50": 1.982,
+    "share": 63.2,
+    "waChange": -18.6
+  },
+  {
+    "iso3": "GIN",
+    "economy": "Guinea",
+    "ppp_2026_bn": 129.755,
+    "published_rank_2026": 100,
+    "pop26": 15.442,
+    "pop50": 23.405,
+    "share": 56.1,
+    "waChange": 74.7
+  },
+  {
+    "iso3": "GEO",
+    "economy": "Georgia",
+    "ppp_2026_bn": 128.236,
+    "published_rank_2026": 101,
+    "pop26": 3.805,
+    "pop50": 3.664,
+    "share": 63.5,
+    "waChange": -5
+  },
+  {
+    "iso3": "LUX",
+    "economy": "Luxembourg",
+    "ppp_2026_bn": 108.959,
+    "published_rank_2026": 102,
+    "pop26": 0.687,
+    "pop50": 0.791,
+    "share": 68.3,
+    "waChange": 2.8
+  },
+  {
+    "iso3": "ZMB",
+    "economy": "Zambia",
+    "ppp_2026_bn": 104.733,
+    "published_rank_2026": 103,
+    "pop26": 22.522,
+    "pop50": 38.083,
+    "share": 57.2,
+    "waChange": 87.4
+  },
+  {
+    "iso3": "BHR",
+    "economy": "Bahrain",
+    "ppp_2026_bn": 104.204,
+    "published_rank_2026": 104,
+    "pop26": 1.676,
+    "pop50": 2.139,
+    "share": 77.6,
+    "waChange": 23.1
+  },
+  {
+    "iso3": "GUY",
+    "economy": "Guyana",
+    "ppp_2026_bn": 103.446,
+    "published_rank_2026": 105,
+    "pop26": 0.841,
+    "pop50": 0.941,
+    "share": 64.1,
+    "waChange": 16.3
+  },
+  {
+    "iso3": "SEN",
+    "economy": "Senegal",
+    "ppp_2026_bn": 103.416,
+    "published_rank_2026": 106,
+    "pop26": 19.367,
+    "pop50": 30.365,
+    "share": 58.8,
+    "waChange": 71.6
+  },
+  {
+    "iso3": "AFG",
+    "economy": "Afghanistan",
+    "ppp_2026_bn": 99.485,
+    "published_rank_2026": 108,
+    "pop26": 45.047,
+    "pop50": 76.885,
+    "share": 55.2,
+    "waChange": 97
+  },
+  {
+    "iso3": "SLV",
+    "economy": "El Salvador",
+    "ppp_2026_bn": 96.94,
+    "published_rank_2026": 109,
+    "pop26": 6.391,
+    "pop50": 6.663,
+    "share": 67.4,
+    "waChange": 5.7
+  },
+  {
+    "iso3": "MLI",
+    "economy": "Mali",
+    "ppp_2026_bn": 95.793,
+    "published_rank_2026": 110,
+    "pop26": 25.932,
+    "pop50": 46.154,
+    "share": 52,
+    "waChange": 105
+  },
+  {
+    "iso3": "LAO",
+    "economy": "Laos",
+    "ppp_2026_bn": 95.09,
+    "published_rank_2026": 111,
+    "pop26": 7.974,
+    "pop50": 9.757,
+    "share": 65.5,
+    "waChange": 29
+  },
+  {
+    "iso3": "HND",
+    "economy": "Honduras",
+    "ppp_2026_bn": 92.486,
+    "published_rank_2026": 112,
+    "pop26": 11.185,
+    "pop50": 14.847,
+    "share": 65.3,
+    "waChange": 38
+  },
+  {
+    "iso3": "LVA",
+    "economy": "Latvia",
+    "ppp_2026_bn": 85.532,
+    "published_rank_2026": 113,
+    "pop26": 1.836,
+    "pop50": 1.514,
+    "share": 62.5,
+    "waChange": -22.8
+  },
+  {
+    "iso3": "BIH",
+    "economy": "Bosnia and Herzegovina",
+    "ppp_2026_bn": 83.688,
+    "published_rank_2026": 114,
+    "pop26": 3.114,
+    "pop50": 2.455,
+    "share": 64.1,
+    "waChange": -32.9
+  },
+  {
+    "iso3": "ARM",
+    "economy": "Armenia",
+    "ppp_2026_bn": 83.239,
+    "published_rank_2026": 115,
+    "pop26": 2.931,
+    "pop50": 2.495,
+    "share": 66.3,
+    "waChange": -20.8
+  },
+  {
+    "iso3": "MNG",
+    "economy": "Mongolia",
+    "ppp_2026_bn": 81.47,
+    "published_rank_2026": 116,
+    "pop26": 3.557,
+    "pop50": 4.501,
+    "share": 63.2,
+    "waChange": 28.8
+  },
+  {
+    "iso3": "BFA",
+    "economy": "Burkina Faso",
+    "ppp_2026_bn": 79.822,
+    "published_rank_2026": 117,
+    "pop26": 24.602,
+    "pop50": 37.304,
+    "share": 56.4,
+    "waChange": 75.2
+  },
+  {
+    "iso3": "BEN",
+    "economy": "Benin",
+    "ppp_2026_bn": 78.912,
+    "published_rank_2026": 118,
+    "pop26": 15.17,
+    "pop50": 24.434,
+    "share": 55.7,
+    "waChange": 79.9
+  },
+  {
+    "iso3": "KGZ",
+    "economy": "Kyrgyzstan",
+    "ppp_2026_bn": 76.238,
+    "published_rank_2026": 119,
+    "pop26": 7.4,
+    "pop50": 9.643,
+    "share": 62.2,
+    "waChange": 36.6
+  },
+  {
+    "iso3": "EST",
+    "economy": "Estonia",
+    "ppp_2026_bn": 73.391,
+    "published_rank_2026": 120,
+    "pop26": 1.331,
+    "pop50": 1.174,
+    "share": 62.9,
+    "waChange": -19.5
+  },
+  {
+    "iso3": "TJK",
+    "economy": "Tajikistan",
+    "ppp_2026_bn": 70.835,
+    "published_rank_2026": 121,
+    "pop26": 10.979,
+    "pop50": 15.575,
+    "share": 60.2,
+    "waChange": 52.7
+  },
+  {
+    "iso3": "LBN",
+    "economy": "Lebanon",
+    "ppp_2026_bn": 69.944,
+    "published_rank_2026": 122,
+    "pop26": 5.897,
+    "pop50": 6.999,
+    "share": 64.1,
+    "waChange": 18
+  },
+  {
+    "iso3": "NIC",
+    "economy": "Nicaragua",
+    "ppp_2026_bn": 69.819,
+    "published_rank_2026": 123,
+    "pop26": 7.097,
+    "pop50": 8.756,
+    "share": 66.1,
+    "waChange": 25.5
+  },
+  {
+    "iso3": "MDG",
+    "economy": "Madagascar",
+    "ppp_2026_bn": 68.658,
+    "published_rank_2026": 124,
+    "pop26": 33.522,
+    "pop50": 53.185,
+    "share": 57.7,
+    "waChange": 74.6
+  },
+  {
+    "iso3": "CYP",
+    "economy": "Cyprus",
+    "ppp_2026_bn": 67.972,
+    "published_rank_2026": 125,
+    "pop26": 1.382,
+    "pop50": 1.508,
+    "share": 68.8,
+    "waChange": -2.1
+  },
+  {
+    "iso3": "ALB",
+    "economy": "Albania",
+    "ppp_2026_bn": 67.609,
+    "published_rank_2026": 126,
+    "pop26": 2.751,
+    "pop50": 2.24,
+    "share": 65.5,
+    "waChange": -23.4
+  },
+  {
+    "iso3": "RWA",
+    "economy": "Rwanda",
+    "ppp_2026_bn": 67.324,
+    "published_rank_2026": 127,
+    "pop26": 14.89,
+    "pop50": 22.708,
+    "share": 59.1,
+    "waChange": 67
+  },
+  {
+    "iso3": "TCD",
+    "economy": "Chad",
+    "ppp_2026_bn": 66.904,
+    "published_rank_2026": 128,
+    "pop26": 21.56,
+    "pop50": 38.858,
+    "share": 51.9,
+    "waChange": 105.3
+  },
+  {
+    "iso3": "NER",
+    "economy": "Niger",
+    "ppp_2026_bn": 66.767,
+    "published_rank_2026": 129,
+    "pop26": 28.815,
+    "pop50": 52.514,
+    "share": 51.3,
+    "waChange": 118.9
+  },
+  {
+    "iso3": "MOZ",
+    "economy": "Mozambique",
+    "ppp_2026_bn": 63.38,
+    "published_rank_2026": 130,
+    "pop26": 36.64,
+    "pop50": 63.531,
+    "share": 53.3,
+    "waChange": 102.6
+  },
+  {
+    "iso3": "GAB",
+    "economy": "Gabon",
+    "ppp_2026_bn": 61.776,
+    "published_rank_2026": 131,
+    "pop26": 2.647,
+    "pop50": 4.085,
+    "share": 59.7,
+    "waChange": 63.5
+  },
+  {
+    "iso3": "MKD",
+    "economy": "North Macedonia",
+    "ppp_2026_bn": 57.79,
+    "published_rank_2026": 132,
+    "pop26": 1.804,
+    "pop50": 1.513,
+    "share": 64.9,
+    "waChange": -23
+  },
+  {
+    "iso3": "BWA",
+    "economy": "Botswana",
+    "ppp_2026_bn": 57.197,
+    "published_rank_2026": 133,
+    "pop26": 2.603,
+    "pop50": 3.437,
+    "share": 64,
+    "waChange": 42.5
+  },
+  {
+    "iso3": "TTO",
+    "economy": "Trinidad and Tobago",
+    "ppp_2026_bn": 52.888,
+    "published_rank_2026": 134,
+    "pop26": 1.513,
+    "pop50": 1.4,
+    "share": 69.4,
+    "waChange": -15.9
+  },
+  {
+    "iso3": "PNG",
+    "economy": "Papua New Guinea",
+    "ppp_2026_bn": 52.269,
+    "published_rank_2026": 135,
+    "pop26": 10.948,
+    "pop50": 14.907,
+    "share": 63.4,
+    "waChange": 43.6
+  },
+  {
+    "iso3": "MDA",
+    "economy": "Moldova",
+    "ppp_2026_bn": 49.567,
+    "published_rank_2026": 136,
+    "pop26": 2.961,
+    "pop50": 2.352,
+    "share": 63.4,
+    "waChange": -22.5
+  },
+  {
+    "iso3": "MLT",
+    "economy": "Malta",
+    "ppp_2026_bn": 46.813,
+    "published_rank_2026": 137,
+    "pop26": 0.549,
+    "pop50": 0.536,
+    "share": 66.4,
+    "waChange": -11.2
+  },
+  {
+    "iso3": "BRN",
+    "economy": "Brunei",
+    "ppp_2026_bn": 45.554,
+    "published_rank_2026": 138,
+    "pop26": 0.47,
+    "pop50": 0.52,
+    "share": 72,
+    "waChange": 0.6
+  },
+  {
+    "iso3": "COG",
+    "economy": "Republic of the Congo",
+    "ppp_2026_bn": 45.476,
+    "published_rank_2026": 139,
+    "pop26": 6.638,
+    "pop50": 11.006,
+    "share": 57.2,
+    "waChange": 51
+  },
+  {
+    "iso3": "MWI",
+    "economy": "Malawi",
+    "ppp_2026_bn": 45.014,
+    "published_rank_2026": 140,
+    "pop26": 22.786,
+    "pop50": 37.362,
+    "share": 57.6,
+    "waChange": 84.8
+  },
+  {
+    "iso3": "MUS",
+    "economy": "Mauritius",
+    "ppp_2026_bn": 43.92,
+    "published_rank_2026": 141,
+    "pop26": 1.265,
+    "pop50": 1.107,
+    "share": 71.2,
+    "waChange": -22.8
+  },
+  {
+    "iso3": "MRT",
+    "economy": "Mauritania",
+    "ppp_2026_bn": 43.66,
+    "published_rank_2026": 142,
+    "pop26": 5.461,
+    "pop50": 9.416,
+    "share": 54.5,
+    "waChange": 95.1
+  },
+  {
+    "iso3": "NAM",
+    "economy": "Namibia",
+    "ppp_2026_bn": 39.091,
+    "published_rank_2026": 143,
+    "pop26": 3.153,
+    "pop50": 4.512,
+    "share": 59.7,
+    "waChange": 57.6
+  },
+  {
+    "iso3": "JAM",
+    "economy": "Jamaica",
+    "ppp_2026_bn": 38.991,
+    "published_rank_2026": 144,
+    "pop26": 2.833,
+    "pop50": 2.455,
+    "share": 73.1,
+    "waChange": -18.6
+  },
+  {
+    "iso3": "HTI",
+    "economy": "Haiti",
+    "ppp_2026_bn": 38.251,
+    "published_rank_2026": 145,
+    "pop26": 12.038,
+    "pop50": 14.711,
+    "share": 64.6,
+    "waChange": 29.4
+  },
+  {
+    "iso3": "TGO",
+    "economy": "Togo",
+    "ppp_2026_bn": 37.956,
+    "published_rank_2026": 146,
+    "pop26": 9.931,
+    "pop50": 15.585,
+    "share": 57.7,
+    "waChange": 68.7
+  },
+  {
+    "iso3": "SLE",
+    "economy": "Sierra Leone",
+    "ppp_2026_bn": 35.399,
+    "published_rank_2026": 147,
+    "pop26": 8.997,
+    "pop50": 12.948,
+    "share": 59.3,
+    "waChange": 61.5
+  },
+  {
+    "iso3": "SOM",
+    "economy": "Somalia",
+    "ppp_2026_bn": 34.464,
+    "published_rank_2026": 148,
+    "pop26": 20.306,
+    "pop50": 37.207,
+    "share": 50.8,
+    "waChange": 115.2
+  },
+  {
+    "iso3": "ISL",
+    "economy": "Iceland",
+    "ppp_2026_bn": 33.036,
+    "published_rank_2026": 150,
+    "pop26": 0.402,
+    "pop50": 0.433,
+    "share": 66.5,
+    "waChange": 1.8
+  },
+  {
+    "iso3": "GNQ",
+    "economy": "Equatorial Guinea",
+    "ppp_2026_bn": 31.781,
+    "published_rank_2026": 151,
+    "pop26": 1.984,
+    "pop50": 3.144,
+    "share": 59.2,
+    "waChange": 69.2
+  },
+  {
+    "iso3": "YEM",
+    "economy": "Yemen",
+    "ppp_2026_bn": 30.433,
+    "published_rank_2026": 152,
+    "pop26": 42.962,
+    "pop50": 70.976,
+    "share": 56.5,
+    "waChange": 87.4
+  },
+  {
+    "iso3": "PSE",
+    "economy": "West Bank and Gaza",
+    "ppp_2026_bn": 27.063,
+    "published_rank_2026": 153,
+    "pop26": 5.693,
+    "pop50": 8.452,
+    "share": 58.8,
+    "waChange": 64.2
+  },
+  {
+    "iso3": "MNE",
+    "economy": "Montenegro",
+    "ppp_2026_bn": 22.833,
+    "published_rank_2026": 154,
+    "pop26": 0.626,
+    "pop50": 0.533,
+    "share": 63.7,
+    "waChange": -21.4
+  },
+  {
+    "iso3": "BHS",
+    "economy": "Bahamas",
+    "ppp_2026_bn": 19.691,
+    "published_rank_2026": 155,
+    "pop26": 0.405,
+    "pop50": 0.424,
+    "share": 70.3,
+    "waChange": -3.7
+  },
+  {
+    "iso3": "SSD",
+    "economy": "South Sudan",
+    "ppp_2026_bn": 19.674,
+    "published_rank_2026": 156,
+    "pop26": 12.436,
+    "pop50": 18.342,
+    "share": 59.3,
+    "waChange": 60.2
+  },
+  {
+    "iso3": "SWZ",
+    "economy": "Eswatini",
+    "ppp_2026_bn": 16.982,
+    "published_rank_2026": 157,
+    "pop26": 1.27,
+    "pop50": 1.505,
+    "share": 62.8,
+    "waChange": 28.8
+  },
+  {
+    "iso3": "BTN",
+    "economy": "Bhutan",
+    "ppp_2026_bn": 16.111,
+    "published_rank_2026": 158,
+    "pop26": 0.802,
+    "pop50": 0.882,
+    "share": 73.2,
+    "waChange": 5
+  },
+  {
+    "iso3": "FJI",
+    "economy": "Fiji",
+    "ppp_2026_bn": 16.005,
+    "published_rank_2026": 159,
+    "pop26": 0.937,
+    "pop50": 1,
+    "share": 66.6,
+    "waChange": 8.9
+  },
+  {
+    "iso3": "SUR",
+    "economy": "Suriname",
+    "ppp_2026_bn": 15.808,
+    "published_rank_2026": 160,
+    "pop26": 0.645,
+    "pop50": 0.734,
+    "share": 66.5,
+    "waChange": 11.8
+  },
+  {
+    "iso3": "MDV",
+    "economy": "Maldives",
+    "ppp_2026_bn": 15.786,
+    "published_rank_2026": 161,
+    "pop26": 0.532,
+    "pop50": 0.59,
+    "share": 76.1,
+    "waChange": -3.6
+  },
+  {
+    "iso3": "BDI",
+    "economy": "Burundi",
+    "ppp_2026_bn": 15.443,
+    "published_rank_2026": 162,
+    "pop26": 14.729,
+    "pop50": 24.132,
+    "share": 53.8,
+    "waChange": 88.3
+  },
+  {
+    "iso3": "LBR",
+    "economy": "Liberia",
+    "ppp_2026_bn": 12.371,
+    "published_rank_2026": 163,
+    "pop26": 5.854,
+    "pop50": 8.911,
+    "share": 57.8,
+    "waChange": 70.9
+  },
+  {
+    "iso3": "CAF",
+    "economy": "Central African Republic",
+    "ppp_2026_bn": 12.365,
+    "published_rank_2026": 164,
+    "pop26": 5.699,
+    "pop50": 10.617,
+    "share": 49.3,
+    "waChange": 127.4
+  },
+  {
+    "iso3": "GMB",
+    "economy": "Gambia",
+    "ppp_2026_bn": 11.387,
+    "published_rank_2026": 165,
+    "pop26": 2.884,
+    "pop50": 4.302,
+    "share": 57.3,
+    "waChange": 72.7
+  },
+  {
+    "iso3": "DJI",
+    "economy": "Djibouti",
+    "ppp_2026_bn": 10.754,
+    "published_rank_2026": 166,
+    "pop26": 1.199,
+    "pop50": 1.531,
+    "share": 66.3,
+    "waChange": 29
+  },
+  {
+    "iso3": "LSO",
+    "economy": "Lesotho",
+    "ppp_2026_bn": 7.945,
+    "published_rank_2026": 168,
+    "pop26": 2.389,
+    "pop50": 2.993,
+    "share": 62.2,
+    "waChange": 38.1
+  },
+  {
+    "iso3": "BRB",
+    "economy": "Barbados",
+    "ppp_2026_bn": 7.699,
+    "published_rank_2026": 169,
+    "pop26": 0.283,
+    "pop50": 0.264,
+    "share": 65.6,
+    "waChange": -13.3
+  },
+  {
+    "iso3": "TLS",
+    "economy": "Timor-Leste",
+    "ppp_2026_bn": 7.548,
+    "published_rank_2026": 170,
+    "pop26": 1.437,
+    "pop50": 1.889,
+    "share": 61.9,
+    "waChange": 48.5
+  },
+  {
+    "iso3": "GNB",
+    "economy": "Guinea-Bissau",
+    "ppp_2026_bn": 7.239,
+    "published_rank_2026": 171,
+    "pop26": 2.298,
+    "pop50": 3.439,
+    "share": 58.6,
+    "waChange": 66.9
+  },
+  {
+    "iso3": "CPV",
+    "economy": "Cabo Verde",
+    "ppp_2026_bn": 6.961,
+    "published_rank_2026": 172,
+    "pop26": 0.53,
+    "pop50": 0.566,
+    "share": 68.4,
+    "waChange": 6.7
+  },
+  {
+    "iso3": "BLZ",
+    "economy": "Belize",
+    "ppp_2026_bn": 6.657,
+    "published_rank_2026": 174,
+    "pop26": 0.429,
+    "pop50": 0.517,
+    "share": 68.5,
+    "waChange": 22.1
+  },
+  {
+    "iso3": "LCA",
+    "economy": "Saint Lucia",
+    "ppp_2026_bn": 5.403,
+    "published_rank_2026": 176,
+    "pop26": 0.18,
+    "pop50": 0.172,
+    "share": 72.7,
+    "waChange": -12.2
+  },
+  {
+    "iso3": "SYC",
+    "economy": "Seychelles",
+    "ppp_2026_bn": 4.593,
+    "published_rank_2026": 177,
+    "pop26": 0.135,
+    "pop50": 0.142,
+    "share": 71.5,
+    "waChange": -3.8
+  },
+  {
+    "iso3": "COM",
+    "economy": "Comoros",
+    "ppp_2026_bn": 3.899,
+    "published_rank_2026": 178,
+    "pop26": 0.899,
+    "pop50": 1.308,
+    "share": 58.8,
+    "waChange": 57.5
+  },
+  {
+    "iso3": "ATG",
+    "economy": "Antigua and Barbuda",
+    "ppp_2026_bn": 3.506,
+    "published_rank_2026": 179,
+    "pop26": 0.095,
+    "pop50": 0.095,
+    "share": 70,
+    "waChange": -10.9
+  },
+  {
+    "iso3": "GRD",
+    "economy": "Grenada",
+    "ppp_2026_bn": 2.721,
+    "published_rank_2026": 181,
+    "pop26": 0.117,
+    "pop50": 0.113,
+    "share": 68.4,
+    "waChange": -6.3
+  },
+  {
+    "iso3": "VCT",
+    "economy": "Saint Vincent and the Grenadines",
+    "ppp_2026_bn": 2.421,
+    "published_rank_2026": 182,
+    "pop26": 0.099,
+    "pop50": 0.089,
+    "share": 66.9,
+    "waChange": -15.9
+  },
+  {
+    "iso3": "SLB",
+    "economy": "Solomon Islands",
+    "ppp_2026_bn": 2.218,
+    "published_rank_2026": 183,
+    "pop26": 0.858,
+    "pop50": 1.309,
+    "share": 60,
+    "waChange": 64
+  },
+  {
+    "iso3": "WSM",
+    "economy": "Samoa",
+    "ppp_2026_bn": 1.853,
+    "published_rank_2026": 184,
+    "pop26": 0.221,
+    "pop50": 0.273,
+    "share": 56,
+    "waChange": 30.6
+  },
+  {
+    "iso3": "STP",
+    "economy": "Sao Tome and Principe",
+    "ppp_2026_bn": 1.593,
+    "published_rank_2026": 186,
+    "pop26": 0.245,
+    "pop50": 0.365,
+    "share": 58.7,
+    "waChange": 60.3
+  },
+  {
+    "iso3": "VUT",
+    "economy": "Vanuatu",
+    "ppp_2026_bn": 1.416,
+    "published_rank_2026": 188,
+    "pop26": 0.343,
+    "pop50": 0.534,
+    "share": 57.8,
+    "waChange": 69.3
+  },
+  {
+    "iso3": "TON",
+    "economy": "Tonga",
+    "ppp_2026_bn": 0.855,
+    "published_rank_2026": 189,
+    "pop26": 0.103,
+    "pop50": 0.105,
+    "share": 58.4,
+    "waChange": 5.2
+  },
+  {
+    "iso3": "KIR",
+    "economy": "Kiribati",
+    "ppp_2026_bn": 0.517,
+    "published_rank_2026": 190,
+    "pop26": 0.138,
+    "pop50": 0.183,
+    "share": 61.4,
+    "waChange": 40.4
+  }
+]

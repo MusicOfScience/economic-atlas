@@ -39,7 +39,32 @@ def static_audit():
     check(len(r)==585, "WEO audit record count")
     check(sum(x["status"]=="match" for x in r)==572,"WEO matched count")
     check(all(float(x["embedded_millions"])==float(x["independent_extract_millions"]) for x in r if x["status"]=="match"),"WEO reported match mismatch")
-    print("PASS: 75 years, 3,750 rows, embedded JSON and recorded WEO comparisons.")
+    html=(ROOT/"index.html").read_text(encoding="utf-8")
+    working=json.loads(re.search(r'<script id="workingData" type="application/json">([\s\S]*?)</script>',html)[1])
+    check(working==json.loads((ROOT/"data/embedded/workingData.json").read_text()),"Working-age embedded JSON drift")
+    actual=read_csv("economic-atlas-working-age-scenarios.csv")
+    official={r["iso3"]:r for r in read_csv("atlas-un-working-age-reconciliation.csv")}
+    check(len(working)==len(actual)==len(official)==180,"Working-age coverage")
+    bycode={r["iso3"]:r for r in working}
+    for r in actual:
+        z=bycode[r["iso3"]];o=official[r["iso3"]]
+        for key,col in [("share","official_share_pct"),("waChange","official_change_pct")]:
+            check(float(r[key])==z[key]==float(o[col]),f"Age input mismatch {r['iso3']} {key}")
+    q=lambda r:r["ppp_2026_bn"]/(r["pop26"]*r["share"]/100)
+    u=q(bycode["USA"])
+    for k in range(4):
+        for mode in ("working_age","total_population"):
+            result=[]
+            for z in working:
+                ratio=1+z["waChange"]/100 if mode=="working_age" else z["pop50"]/z["pop26"]
+                value=z["ppp_2026_bn"]*ratio*math.exp(math.log(u/q(z))*(1-math.exp(-k/100*24)))*1.015**24
+                result.append((z["iso3"],value))
+            result.sort(key=lambda r:(-r[1],r[0]))
+            ref={r["iso3"]:r for r in actual}
+            for i,(code,value) in enumerate(result,1):
+                check(math.isclose(float(ref[code][f"{mode}_{k}pct_2050_bn"]),value,rel_tol=1e-12),f"Scenario {code} {mode} {k}")
+                check(int(ref[code][f"{mode}_{k}pct_rank"])==i,f"Scenario rank {code} {mode} {k}")
+    print("PASS: 75 years, 3,750 rows, embedded JSON, WEO comparisons, 360 age inputs and 1,440 scenario values/ranks.")
 def raw_blob(url,expected):
     with urllib.request.urlopen(url,timeout=90) as f:
         raw=f.read()

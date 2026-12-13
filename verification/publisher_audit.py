@@ -79,6 +79,8 @@ def un_age():
         k=(r["ISO3_code"],r["Time"]);age=int(r["AgeGrpStart"]);v=float(r["PopTotal"])
         total[k]+=v
         if 15<=age<65:wa[k]+=v
+    if META[-1]["sha256"]!="a04d7d1486a5eb2832cc812d599448f0a71e8ac9e1e7e6fa4066673d6a2487cd":
+        raise ValueError("Official UN age source revision changed; reconcile before updating.")
     rows=[]
     for r in read("economic-atlas-working-age-scenarios.csv"):
         k26=(r["iso3"],"2026");k50=(r["iso3"],"2050")
@@ -86,7 +88,7 @@ def un_age():
         else:values=(100*wa[k26]/total[k26],100*(wa[k50]/wa[k26]-1))
         for key,v in zip(("share","waChange"),values):
             o=float(r[key])
-            rows.append(dict(iso3=r["iso3"],metric=key,embedded_percent=o,official_percent=v,status="missing" if v is None else "match" if abs(o-v)<=.05000001 else "difference"))
+            rows.append(dict(iso3=r["iso3"],metric=key,embedded_percent=o,official_percent=v,status="missing" if v is None else "match" if abs(o-v)<=.00500001 else "difference"))
     return save("un-working-age",rows)
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("source",choices=["wdi","weo","un-total","un-age"]);a=p.parse_args()
