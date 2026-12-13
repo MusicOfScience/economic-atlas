@@ -17,6 +17,11 @@ def run(engine, width, height, fixture=None, base_url=None):
         page.goto(base_url+"/index.html",wait_until="domcontentloaded",timeout=30000)
         page.locator("#storyBars .storybar").first.wait_for()
         assert page.locator("#storyBars .storybar").count()==10
+        assert page.locator("#story [data-mode=share]").get_attribute("aria-pressed")=="true"
+        assert "31.3%" in page.locator("#storyInsight").inner_text()
+        assert "India" in page.locator("#storyFutureComparison").inner_text()
+        assert "Common growth: China > United States > India" in page.locator("#storyFutureComparison").inner_text()
+        assert "Moderated momentum: China > India > United States" in page.locator("#storyFutureComparison").inner_text()
         for y in range(1951,2026):
             page.select_option("#storyJump",str(y))
             assert page.locator("#storyYearBig").inner_text()==str(y)
