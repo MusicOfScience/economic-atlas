@@ -1,0 +1,11 @@
+iso3,nominal_1990,nominal_2021,ppp_1990,ppp_2021,quota_1990,quota_2023,nominal_change_pp,nominal_gap_1990,nominal_gap_later,ppp_change_pp,ppp_gap_1990,ppp_gap_later,quota_change_pp,source_url
+USA,26.2,24.2,20.3,15.7,20.04,17.43,-2.0,-6.16,-6.77,-4.600000000000001,-0.2600000000000015,1.7300000000000004,-2.6099999999999994,https://research.nus.edu.sg/eai/wp-content/uploads/2020/11/5_Srinivas.pdf
+CHN,1.6,18.4,3.8,18.6,2.67,6.4,16.799999999999997,1.0699999999999998,-11.999999999999998,14.8,-1.13,-12.2,3.73,https://research.nus.edu.sg/eai/wp-content/uploads/2020/11/5_Srinivas.pdf
+JPN,13.8,5.1,8.4,3.6,4.7,6.47,-8.700000000000001,-9.1,1.37,-4.800000000000001,-3.7,2.87,1.7699999999999996,https://research.nus.edu.sg/eai/wp-content/uploads/2020/11/5_Srinivas.pdf
+DEU,7.8,4.4,5.3,3.3,6.04,5.6,-3.3999999999999995,-1.7599999999999998,1.1999999999999993,-2.0,0.7400000000000002,2.3,-0.4400000000000004,https://research.nus.edu.sg/eai/wp-content/uploads/2020/11/5_Srinivas.pdf
+IND,1.4,3.3,3.6,7.0,2.5,2.75,1.9,1.1,-0.5499999999999998,3.4,-1.1,-4.25,0.25,https://research.nus.edu.sg/eai/wp-content/uploads/2020/11/5_Srinivas.pdf
+GBR,4.8,3.2,3.3,2.3,6.93,4.23,-1.5999999999999996,2.13,1.0300000000000002,-1.0,3.63,1.9300000000000008,-2.6999999999999997,https://research.nus.edu.sg/eai/wp-content/uploads/2020/11/5_Srinivas.pdf
+FRA,5.6,3.1,3.5,2.4,5.01,4.23,-2.5,-0.5899999999999999,1.1300000000000003,-1.1,1.5099999999999998,1.8300000000000003,-0.7799999999999994,https://research.nus.edu.sg/eai/wp-content/uploads/2020/11/5_Srinivas.pdf
+RUS,2.3,1.8,4.0,3.3,,2.71,-0.4999999999999998,,0.91,-0.7000000000000002,,-0.5899999999999999,,https://research.nus.edu.sg/eai/wp-content/uploads/2020/11/5_Srinivas.pdf
+BRA,1.7,1.7,3.4,2.4,1.6,2.32,0.0,-0.0999999999999998,0.6199999999999999,-1.0,-1.7999999999999998,-0.08,0.7199999999999998,https://research.nus.edu.sg/eai/wp-content/uploads/2020/11/5_Srinivas.pdf
+ZAF,0.5,0.4,0.9,0.6,1.0,0.64,-0.0999999999999999,0.5,0.24,-0.3,0.0999999999999999,0.04,-0.36,https://research.nus.edu.sg/eai/wp-content/uploads/2020/11/5_Srinivas.pdf

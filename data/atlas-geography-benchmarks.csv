@@ -1,0 +1,61 @@
+subset,horizon,window,model,n,mae_log,rmse_log
+all,1,all,Persistence,780,0.130528,0.249368
+all,1,all,Resource gap,780,0.128996,0.246159
+all,1,all,Gap + historical mean,780,0.128803,0.245533
+all,1,all,Gap + land spending,780,0.129557,0.246313
+all,1,all,Gap + nearby spending,780,0.130139,0.246322
+all,1,all,Gap + land conflict,780,0.129465,0.246476
+all,1,all,Gap + nearby conflict,780,0.12957,0.24626
+all,1,all,Gap + history + nearby spending,780,0.130146,0.245696
+all,1,all,Gap + history + nearby conflict,780,0.129056,0.245582
+all,1,all,Gap + history + both,780,0.130236,0.245889
+all,5,all,Persistence,676,0.316066,0.46871
+all,5,nonoverlap,Persistence,156,0.293153,0.422849
+all,5,all,Resource gap,676,0.292674,0.438319
+all,5,nonoverlap,Resource gap,156,0.273252,0.404613
+all,5,all,Gap + historical mean,676,0.287387,0.429008
+all,5,nonoverlap,Gap + historical mean,156,0.268387,0.396114
+all,5,all,Gap + land spending,676,0.300555,0.457745
+all,5,nonoverlap,Gap + land spending,156,0.281262,0.426303
+all,5,all,Gap + nearby spending,676,0.304266,0.450613
+all,5,nonoverlap,Gap + nearby spending,156,0.28339,0.415602
+all,5,all,Gap + land conflict,676,0.297761,0.447477
+all,5,nonoverlap,Gap + land conflict,156,0.278121,0.413688
+all,5,all,Gap + nearby conflict,676,0.29643,0.443051
+all,5,nonoverlap,Gap + nearby conflict,156,0.276909,0.409962
+all,5,all,Gap + history + nearby spending,676,0.300044,0.441178
+all,5,nonoverlap,Gap + history + nearby spending,156,0.279366,0.405661
+all,5,all,Gap + history + nearby conflict,676,0.291174,0.434339
+all,5,nonoverlap,Gap + history + nearby conflict,156,0.271949,0.401171
+all,5,all,Gap + history + both,676,0.301411,0.44313
+all,5,nonoverlap,Gap + history + both,156,0.280808,0.407488
+exclude_USA_CHN,1,all,Persistence,720,0.124835,0.243514
+exclude_USA_CHN,1,all,Resource gap,720,0.122975,0.24008
+exclude_USA_CHN,1,all,Gap + historical mean,720,0.124282,0.238816
+exclude_USA_CHN,1,all,Gap + land spending,720,0.123425,0.240142
+exclude_USA_CHN,1,all,Gap + nearby spending,720,0.123402,0.240301
+exclude_USA_CHN,1,all,Gap + land conflict,720,0.123261,0.240241
+exclude_USA_CHN,1,all,Gap + nearby conflict,720,0.1232,0.240125
+exclude_USA_CHN,1,all,Gap + history + nearby spending,720,0.124929,0.23912
+exclude_USA_CHN,1,all,Gap + history + nearby conflict,720,0.124322,0.238869
+exclude_USA_CHN,1,all,Gap + history + both,720,0.125045,0.239224
+exclude_USA_CHN,5,all,Persistence,624,0.280233,0.42851
+exclude_USA_CHN,5,nonoverlap,Persistence,144,0.247007,0.355605
+exclude_USA_CHN,5,all,Resource gap,624,0.260721,0.405489
+exclude_USA_CHN,5,nonoverlap,Resource gap,144,0.230986,0.342107
+exclude_USA_CHN,5,all,Gap + historical mean,624,0.259862,0.400022
+exclude_USA_CHN,5,nonoverlap,Gap + historical mean,144,0.231259,0.338456
+exclude_USA_CHN,5,all,Gap + land spending,624,0.262325,0.406986
+exclude_USA_CHN,5,nonoverlap,Gap + land spending,144,0.232272,0.34613
+exclude_USA_CHN,5,all,Gap + nearby spending,624,0.264122,0.40728
+exclude_USA_CHN,5,nonoverlap,Gap + nearby spending,144,0.238202,0.344901
+exclude_USA_CHN,5,all,Gap + land conflict,624,0.261455,0.406192
+exclude_USA_CHN,5,nonoverlap,Gap + land conflict,144,0.230676,0.341843
+exclude_USA_CHN,5,all,Gap + nearby conflict,624,0.262134,0.405971
+exclude_USA_CHN,5,nonoverlap,Gap + nearby conflict,144,0.231844,0.342622
+exclude_USA_CHN,5,all,Gap + history + nearby spending,624,0.263758,0.40126
+exclude_USA_CHN,5,nonoverlap,Gap + history + nearby spending,144,0.239449,0.341129
+exclude_USA_CHN,5,all,Gap + history + nearby conflict,624,0.261472,0.401128
+exclude_USA_CHN,5,nonoverlap,Gap + history + nearby conflict,144,0.232622,0.339916
+exclude_USA_CHN,5,all,Gap + history + both,624,0.264451,0.402199
+exclude_USA_CHN,5,nonoverlap,Gap + history + both,144,0.240162,0.342328

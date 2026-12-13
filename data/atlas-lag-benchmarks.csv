@@ -1,0 +1,49 @@
+subset,horizon,window,model,n,mae_log,rmse_log
+all,1,all,Persistence,780,0.1305284367,0.2493684195
+all,1,all,Military momentum,780,0.1313668631,0.2495795616
+all,1,all,GDP momentum,780,0.1298509981,0.2500397898
+all,1,all,Combined momentum,780,0.1297751889,0.2490712416
+all,1,all,Gap only,780,0.1289963559,0.2461592872
+all,1,all,Gap + military momentum,780,0.1286712607,0.2462355379
+all,1,all,Gap + GDP momentum,780,0.1285544755,0.2465868559
+all,1,all,Full,780,0.1283558743,0.2465231563
+all,5,all,Persistence,676,0.3160657129,0.4687102192
+all,5,all,Military momentum,676,0.324686261,0.475262906
+all,5,all,GDP momentum,676,0.3181980474,0.4773286139
+all,5,all,Combined momentum,676,0.3150326803,0.4712661906
+all,5,all,Gap only,676,0.2926741476,0.4383191935
+all,5,all,Gap + military momentum,676,0.2943720281,0.4404120158
+all,5,all,Gap + GDP momentum,676,0.2939582976,0.4404747207
+all,5,all,Full,676,0.2945007203,0.4420094709
+all,5,nonoverlap,Persistence,156,0.2931534366,0.4228486581
+all,5,nonoverlap,Military momentum,156,0.2967970565,0.4392135308
+all,5,nonoverlap,GDP momentum,156,0.2895611803,0.4355182383
+all,5,nonoverlap,Combined momentum,156,0.282980839,0.4301943713
+all,5,nonoverlap,Gap only,156,0.2732521353,0.4046125364
+all,5,nonoverlap,Gap + military momentum,156,0.2734361885,0.4054794459
+all,5,nonoverlap,Gap + GDP momentum,156,0.273536459,0.4060708912
+all,5,nonoverlap,Full,156,0.2727474427,0.4064378661
+exclude_USA_CHN,1,all,Persistence,720,0.124835315,0.2435135393
+exclude_USA_CHN,1,all,Military momentum,720,0.1270120292,0.2409353114
+exclude_USA_CHN,1,all,GDP momentum,720,0.1237130246,0.2436549777
+exclude_USA_CHN,1,all,Combined momentum,720,0.1262821955,0.2396332476
+exclude_USA_CHN,1,all,Gap only,720,0.1229745492,0.2400800186
+exclude_USA_CHN,1,all,Gap + military momentum,720,0.125108721,0.2382402739
+exclude_USA_CHN,1,all,Gap + GDP momentum,720,0.1223231928,0.2403968388
+exclude_USA_CHN,1,all,Full,720,0.1249021446,0.2379446342
+exclude_USA_CHN,5,all,Persistence,624,0.2802326011,0.428510011
+exclude_USA_CHN,5,all,Military momentum,624,0.2799520428,0.4245419586
+exclude_USA_CHN,5,all,GDP momentum,624,0.2791510081,0.4340654043
+exclude_USA_CHN,5,all,Combined momentum,624,0.2713080802,0.4207305005
+exclude_USA_CHN,5,all,Gap only,624,0.260720765,0.4054886138
+exclude_USA_CHN,5,all,Gap + military momentum,624,0.2598844685,0.4025667949
+exclude_USA_CHN,5,all,Gap + GDP momentum,624,0.2606915309,0.4104939049
+exclude_USA_CHN,5,all,Full,624,0.2581904411,0.4050303614
+exclude_USA_CHN,5,nonoverlap,Persistence,144,0.2470072009,0.355604655
+exclude_USA_CHN,5,nonoverlap,Military momentum,144,0.2448846265,0.3570945368
+exclude_USA_CHN,5,nonoverlap,GDP momentum,144,0.2406057826,0.3553361507
+exclude_USA_CHN,5,nonoverlap,Combined momentum,144,0.2329606756,0.3480451529
+exclude_USA_CHN,5,nonoverlap,Gap only,144,0.2309864473,0.3421067001
+exclude_USA_CHN,5,nonoverlap,Gap + military momentum,144,0.2299719383,0.3404190873
+exclude_USA_CHN,5,nonoverlap,Gap + GDP momentum,144,0.2266569442,0.3421831987
+exclude_USA_CHN,5,nonoverlap,Full,144,0.223425895,0.3393383725

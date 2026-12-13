@@ -1,0 +1,16 @@
+source,reporter,partner,year,import_share_pct,export_share_pct,imports_usd_m,exports_usd_m,source_url,note
+WITS,AUS,CHN,2000,7.78,5.45,5569.0,3474.0,https://wits.worldbank.org/CountryProfile/en/Country/AUS/Year/2000/Summarytext,Reported shares and rounded USD millions
+WITS,AUS,CHN,2010,18.84,25.34,38004.0,53740.0,https://wits.worldbank.org/CountryProfile/en/Country/AUS/Year/2010/Summarytext,Reported shares and rounded USD millions
+WITS,AUS,CHN,2020,28.64,37.47,60208.0,92619.0,https://wits.worldbank.org/CountryProfile/en/Country/AUS/Year/2020/Summarytext,Reported shares and rounded USD millions
+WITS,AUS,CHN,2023,24.95,32.56,71821.0,120219.0,https://wits.worldbank.org/CountryProfile/en/Country/AUS/Year/2023/Summarytext,Reported shares and rounded USD millions
+WITS,CHN,AUS,2000,2.23,1.38,5024.00696,3428.87667,https://wits.worldbank.org/CountryProfile/en/Country/CHN/Year/2000/TradeFlow/EXPIMP,Reported partner shares and values converted from USD thousands
+WITS,CHN,AUS,2020,5.69,2.07,117693.7429,53468.16717,https://wits.worldbank.org/CountryProfile/en/Country/CHN/Year/2020/TradeFlow/EXPIMP,Reported partner shares and values converted from USD thousands
+WITS,CHN,AUS,2023,6.09,2.18,155641.0,73814.23818,https://wits.worldbank.org/CountryProfile/en/Country/CHN/Year/2023/Summarytext,Export observation from https://wits.worldbank.org/CountryProfile/en/Country/CHN/Year/2023/TradeFlow/Export/Partner/by-country
+WITS,AUS,USA,2000,19.92,9.95,14256.0,6344.0,https://wits.worldbank.org/CountryProfile/en/Country/AUS/Year/2000/Summarytext,Reported shares and rounded USD millions
+WITS,AUS,USA,2010,11.19,3.97,22562.0,8431.0,https://wits.worldbank.org/CountryProfile/en/Country/AUS/Year/2010/Summarytext,Reported shares and rounded USD millions
+WITS,AUS,USA,2020,11.8,5.19,24813.0,12838.0,https://wits.worldbank.org/CountryProfile/en/Country/AUS/Year/2020/Summarytext,Reported shares and rounded USD millions
+WITS,AUS,USA,2023,11.28,,32482.0,,https://wits.worldbank.org/CountryProfile/en/Country/AUS/Year/2023/Summarytext,Export observation not retrieved
+WITS,AUS,JPN,2000,13.16,19.76,9413.0,12600.0,https://wits.worldbank.org/CountryProfile/en/Country/AUS/Year/2000/Summarytext,Reported shares and rounded USD millions
+WITS,AUS,JPN,2010,8.69,18.9,17526.0,40088.0,https://wits.worldbank.org/CountryProfile/en/Country/AUS/Year/2010/Summarytext,Reported shares and rounded USD millions
+WITS,AUS,JPN,2020,5.97,9.17,12547.0,22654.0,https://wits.worldbank.org/CountryProfile/en/Country/AUS/Year/2020/Summarytext,Reported shares and rounded USD millions
+WITS,AUS,JPN,2023,6.29,9.8,18109.0,36190.0,https://wits.worldbank.org/CountryProfile/en/Country/AUS/Year/2023/Summarytext,Reported shares and rounded USD millions

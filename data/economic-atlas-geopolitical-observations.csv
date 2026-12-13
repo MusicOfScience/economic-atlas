@@ -1,0 +1,196 @@
+iso3,economy,nominal_bn,ppp_bn,military_bn,military_gdp_pct,military_estimate,diplomatic_posts,unsc_permanent,gdp_vintage,military_year,diplomacy_edition,unsc_status_date
+CHN,China,21546.403,44554.951,336.0,1.7,True,274.0,True,October 2026 WEO secondary,2025.0,2024.0,2026-12-13
+USA,United States,32642.373,32642.373,954.0,3.1,False,271.0,True,October 2026 WEO secondary,2025.0,2024.0,2026-12-13
+IND,India,4060.207,19192.617,92.1,2.3,False,201.0,False,October 2026 WEO secondary,2025.0,2024.0,2026-12-13
+RUS,Russia,2861.156,7542.897,190.0,7.5,True,230.0,True,October 2026 WEO secondary,2025.0,2024.0,2026-12-13
+JPN,Japan,4341.986,7324.055,62.2,1.4,False,251.0,False,October 2026 WEO secondary,2025.0,2024.0,2026-12-13
+DEU,Germany,5471.299,6550.995,114.0,2.3,False,217.0,False,October 2026 WEO secondary,2025.0,2024.0,2026-12-13
+IDN,Indonesia,1479.954,5483.042,,,,,False,October 2026 WEO secondary,,,2026-12-13
+BRA,Brazil,2654.761,5266.506,,,,205.0,False,October 2026 WEO secondary,,2024.0,2026-12-13
+GBR,United Kingdom,4268.446,4783.102,89.0,2.4,False,225.0,True,October 2026 WEO secondary,2025.0,2024.0,2026-12-13
+FRA,France,3554.155,4756.403,68.0,2.0,False,249.0,True,October 2026 WEO secondary,2025.0,2024.0,2026-12-13
+TUR,Türkiye,1817.987,4025.804,,,,252.0,False,October 2026 WEO secondary,,2024.0,2026-12-13
+ITA,Italy,2701.737,3898.99,48.1,1.9,False,206.0,False,October 2026 WEO secondary,2025.0,2024.0,2026-12-13
+KOR,South Korea,2245.847,3625.973,47.8,2.6,False,187.0,False,October 2026 WEO secondary,2025.0,2024.0,2026-12-13
+MEX,Mexico,2176.236,3594.397,,,,161.0,False,October 2026 WEO secondary,,2024.0,2026-12-13
+ESP,Spain,2085.276,3001.678,40.2,2.1,False,190.0,False,October 2026 WEO secondary,2025.0,2024.0,2026-12-13
+CAN,Canada,2490.256,2915.715,,,,157.0,False,October 2026 WEO secondary,,2024.0,2026-12-13
+SAU,Saudi Arabia,1343.346,2728.584,83.2,6.5,True,,False,October 2026 WEO secondary,2025.0,,2026-12-13
+EGY,Egypt,442.886,2600.028,,,,,False,October 2026 WEO secondary,,,2026-12-13
+NGA,Nigeria,386.671,2438.18,,,,,False,October 2026 WEO secondary,,,2026-12-13
+TWN,Taiwan,1019.596,2406.687,,,,,False,October 2026 WEO secondary,,,2026-12-13
+POL,Poland,1133.088,2181.83,46.8,4.5,False,135.0,False,October 2026 WEO secondary,2025.0,2024.0,2026-12-13
+AUS,Australia,2110.657,2106.908,,,,124.0,False,October 2026 WEO secondary,,2024.0,2026-12-13
+VNM,Vietnam,542.13,2058.905,,,,,False,October 2026 WEO secondary,,,2026-12-13
+THA,Thailand,599.115,1983.943,,,,,False,October 2026 WEO secondary,,,2026-12-13
+BGD,Bangladesh,506.357,1909.362,,,,,False,October 2026 WEO secondary,,,2026-12-13
+PAK,Pakistan,450.134,1806.861,,,,,False,October 2026 WEO secondary,,,2026-12-13
+IRN,Iran,311.95,1772.668,,,,,False,October 2026 WEO secondary,,,2026-12-13
+MYS,Malaysia,547.1,1624.495,,,,,False,October 2026 WEO secondary,,,2026-12-13
+NLD,Netherlands,1423.856,1599.125,,,,149.0,False,October 2026 WEO secondary,,2024.0,2026-12-13
+ARG,Argentina,768.206,1577.46,,,,150.0,False,October 2026 WEO secondary,,2024.0,2026-12-13
+PHL,Philippines,501.692,1569.841,,,,,False,October 2026 WEO secondary,,,2026-12-13
+COL,Colombia,572.735,1262.046,,,,,False,October 2026 WEO secondary,,,2026-12-13
+SGP,Singapore,667.889,1082.946,,,,,False,October 2026 WEO secondary,,,2026-12-13
+ZAF,South Africa,489.083,1075.434,,,,,False,October 2026 WEO secondary,,,2026-12-13
+KAZ,Kazakhstan,397.921,996.311,,,,,False,October 2026 WEO secondary,,,2026-12-13
+CHE,Switzerland,1135.739,975.753,,,,141.0,False,October 2026 WEO secondary,,2024.0,2026-12-13
+ARE,United Arab Emirates,661.018,968.842,,,,,False,October 2026 WEO secondary,,,2026-12-13
+DZA,Algeria,331.894,947.065,,,,,False,October 2026 WEO secondary,,,2026-12-13
+ROU,Romania,470.091,942.929,,,,,False,October 2026 WEO secondary,,,2026-12-13
+BEL,Belgium,772.699,941.29,,,,,False,October 2026 WEO secondary,,,2026-12-13
+SWE,Sweden,745.081,844.411,,,,,False,October 2026 WEO secondary,,,2026-12-13
+IRL,Ireland,709.972,831.069,,,,,False,October 2026 WEO secondary,,,2026-12-13
+CHL,Chile,402.243,745.751,,,,,False,October 2026 WEO secondary,,,2026-12-13
+AUT,Austria,616.896,725.583,,,,,False,October 2026 WEO secondary,,,2026-12-13
+UKR,Ukraine,229.406,720.723,84.1,40.0,True,,False,October 2026 WEO secondary,2025.0,,2026-12-13
+PER,Peru,399.593,703.327,,,,,False,October 2026 WEO secondary,,,2026-12-13
+CZE,Czechia,427.953,692.166,,,,,False,October 2026 WEO secondary,,,2026-12-13
+NOR,Norway,651.712,657.258,,,,,False,October 2026 WEO secondary,,,2026-12-13
+HKG,Hong Kong SAR,455.156,647.727,,,,,False,October 2026 WEO secondary,,,2026-12-13
+ISR,Israel,746.982,619.724,48.3,7.8,False,,False,October 2026 WEO secondary,2025.0,,2026-12-13
+IRQ,Iraq,245.234,606.636,,,,,False,October 2026 WEO secondary,,,2026-12-13
+PRT,Portugal,375.197,570.956,,,,,False,October 2026 WEO secondary,,,2026-12-13
+UZB,Uzbekistan,178.167,561.582,,,,,False,October 2026 WEO secondary,,,2026-12-13
+ETH,Ethiopia,127.145,561.348,,,,,False,October 2026 WEO secondary,,,2026-12-13
+DNK,Denmark,499.354,560.707,,,,,False,October 2026 WEO secondary,,,2026-12-13
+GRC,Greece,304.627,490.55,,,,,False,October 2026 WEO secondary,,,2026-12-13
+HUN,Hungary,265.911,486.618,,,,140.0,False,October 2026 WEO secondary,,2024.0,2026-12-13
+MAR,Morocco,195.632,472.789,,,,,False,October 2026 WEO secondary,,,2026-12-13
+KEN,Kenya,151.151,436.129,,,,,False,October 2026 WEO secondary,,,2026-12-13
+AGO,Angola,157.297,434.764,,,,,False,October 2026 WEO secondary,,,2026-12-13
+LKA,Sri Lanka,110.68,398.953,,,,,False,October 2026 WEO secondary,,,2026-12-13
+FIN,Finland,338.564,395.396,,,,,False,October 2026 WEO secondary,,,2026-12-13
+DOM,Dominican Republic,145.362,357.746,,,,,False,October 2026 WEO secondary,,,2026-12-13
+QAT,Qatar,203.044,331.217,,,,,False,October 2026 WEO secondary,,,2026-12-13
+GHA,Ghana,128.638,329.911,,,,,False,October 2026 WEO secondary,,,2026-12-13
+BLR,Belarus,108.11,325.565,,,,,False,October 2026 WEO secondary,,,2026-12-13
+ECU,Ecuador,138.199,325.302,,,,,False,October 2026 WEO secondary,,,2026-12-13
+TZA,Tanzania,96.181,322.693,,,,,False,October 2026 WEO secondary,,,2026-12-13
+NZL,New Zealand,273.395,313.675,,,,,False,October 2026 WEO secondary,,,2026-12-13
+GTM,Guatemala,132.27,305.119,,,,,False,October 2026 WEO secondary,,,2026-12-13
+CIV,Côte d’Ivoire,110.446,294.178,,,,,False,October 2026 WEO secondary,,,2026-12-13
+MMR,Myanmar,83.172,291.559,,,,,False,October 2026 WEO secondary,,,2026-12-13
+BGR,Bulgaria,146.507,284.116,,,,,False,October 2026 WEO secondary,,,2026-12-13
+VEN,Venezuela,124.184,282.366,,,,,False,October 2026 WEO secondary,,,2026-12-13
+AZE,Azerbaijan,89.181,281.143,,,,,False,October 2026 WEO secondary,,,2026-12-13
+SVK,Slovakia,167.062,269.179,,,,,False,October 2026 WEO secondary,,,2026-12-13
+OMN,Oman,121.397,250.086,,,,,False,October 2026 WEO secondary,,,2026-12-13
+KWT,Kuwait,146.911,236.414,,,,,False,October 2026 WEO secondary,,,2026-12-13
+COD,DR Congo,122.281,235.277,,,,,False,October 2026 WEO secondary,,,2026-12-13
+SRB,Serbia,111.204,228.475,,,,,False,October 2026 WEO secondary,,,2026-12-13
+PAN,Panama,96.471,217.782,,,,,False,October 2026 WEO secondary,,,2026-12-13
+HRV,Croatia,115.915,211.61,,,,,False,October 2026 WEO secondary,,,2026-12-13
+UGA,Uganda,72.242,206.676,,,,,False,October 2026 WEO secondary,,,2026-12-13
+TUN,Tunisia,62.738,198.912,,,,,False,October 2026 WEO secondary,,,2026-12-13
+NPL,Nepal,45.593,195.832,,,,,False,October 2026 WEO secondary,,,2026-12-13
+CRI,Costa Rica,115.254,185.286,,,,,False,October 2026 WEO secondary,,,2026-12-13
+CMR,Cameroon,64.81,184.92,,,,,False,October 2026 WEO secondary,,,2026-12-13
+LTU,Lithuania,104.721,177.443,,,,,False,October 2026 WEO secondary,,,2026-12-13
+PRI,Puerto Rico,133.222,171.634,,,,,False,October 2026 WEO secondary,,,2026-12-13
+TKM,Turkmenistan,83.0,164.78,,,,,False,October 2026 WEO secondary,,,2026-12-13
+BOL,Bolivia,53.843,162.373,,,,,False,October 2026 WEO secondary,,,2026-12-13
+KHM,Cambodia,54.18,160.111,,,,,False,October 2026 WEO secondary,,,2026-12-13
+JOR,Jordan,64.88,154.467,,,,,False,October 2026 WEO secondary,,,2026-12-13
+PRY,Paraguay,64.001,152.86,,,,,False,October 2026 WEO secondary,,,2026-12-13
+ZWE,Zimbabwe,65.916,150.672,,,,,False,October 2026 WEO secondary,,,2026-12-13
+LBY,Libya,56.948,137.324,,,,,False,October 2026 WEO secondary,,,2026-12-13
+URY,Uruguay,95.155,135.773,,,,,False,October 2026 WEO secondary,,,2026-12-13
+SDN,Sudan,30.861,133.237,,,,,False,October 2026 WEO secondary,,,2026-12-13
+SVN,Slovenia,88.869,132.894,,,,,False,October 2026 WEO secondary,,,2026-12-13
+GIN,Guinea,45.307,129.755,,,,,False,October 2026 WEO secondary,,,2026-12-13
+GEO,Georgia,44.109,128.236,,,,,False,October 2026 WEO secondary,,,2026-12-13
+LUX,Luxembourg,108.33,108.959,,,,,False,October 2026 WEO secondary,,,2026-12-13
+ZMB,Zambia,42.384,104.733,,,,,False,October 2026 WEO secondary,,,2026-12-13
+BHR,Bahrain,46.018,104.204,,,,,False,October 2026 WEO secondary,,,2026-12-13
+GUY,Guyana,40.341,103.446,,,,,False,October 2026 WEO secondary,,,2026-12-13
+SEN,Senegal,37.076,103.416,,,,,False,October 2026 WEO secondary,,,2026-12-13
+MAC,Macao SAR,54.656,100.333,,,,,False,October 2026 WEO secondary,,,2026-12-13
+AFG,Afghanistan,19.711,99.485,,,,,False,October 2026 WEO secondary,,,2026-12-13
+SLV,El Salvador,39.379,96.94,,,,,False,October 2026 WEO secondary,,,2026-12-13
+MLI,Mali,34.909,95.793,,,,,False,October 2026 WEO secondary,,,2026-12-13
+LAO,Laos,18.388,95.09,,,,,False,October 2026 WEO secondary,,,2026-12-13
+HND,Honduras,40.969,92.486,,,,,False,October 2026 WEO secondary,,,2026-12-13
+LVA,Latvia,53.162,85.532,,,,,False,October 2026 WEO secondary,,,2026-12-13
+BIH,Bosnia and Herzegovina,37.264,83.688,,,,,False,October 2026 WEO secondary,,,2026-12-13
+ARM,Armenia,32.974,83.239,,,,,False,October 2026 WEO secondary,,,2026-12-13
+MNG,Mongolia,31.131,81.47,,,,,False,October 2026 WEO secondary,,,2026-12-13
+BFA,Burkina Faso,32.408,79.822,,,,,False,October 2026 WEO secondary,,,2026-12-13
+BEN,Benin,27.41,78.912,,,,,False,October 2026 WEO secondary,,,2026-12-13
+KGZ,Kyrgyzstan,26.687,76.238,,,,,False,October 2026 WEO secondary,,,2026-12-13
+EST,Estonia,51.029,73.391,,,,,False,October 2026 WEO secondary,,,2026-12-13
+TJK,Tajikistan,21.114,70.835,,,,,False,October 2026 WEO secondary,,,2026-12-13
+LBN,Lebanon,34.494,69.944,,,,,False,October 2026 WEO secondary,,,2026-12-13
+NIC,Nicaragua,25.404,69.819,,,,,False,October 2026 WEO secondary,,,2026-12-13
+MDG,Madagascar,20.975,68.658,,,,,False,October 2026 WEO secondary,,,2026-12-13
+CYP,Cyprus,44.292,67.972,,,,,False,October 2026 WEO secondary,,,2026-12-13
+ALB,Albania,32.769,67.609,,,,,False,October 2026 WEO secondary,,,2026-12-13
+RWA,Rwanda,18.673,67.324,,,,,False,October 2026 WEO secondary,,,2026-12-13
+TCD,Chad,25.237,66.904,,,,,False,October 2026 WEO secondary,,,2026-12-13
+NER,Niger,23.367,66.767,,,,,False,October 2026 WEO secondary,,,2026-12-13
+MOZ,Mozambique,24.769,63.38,,,,,False,October 2026 WEO secondary,,,2026-12-13
+GAB,Gabon,25.993,61.776,,,,,False,October 2026 WEO secondary,,,2026-12-13
+MKD,North Macedonia,21.236,57.79,,,,,False,October 2026 WEO secondary,,,2026-12-13
+BWA,Botswana,22.125,57.197,,,,,False,October 2026 WEO secondary,,,2026-12-13
+TTO,Trinidad and Tobago,26.818,52.888,,,,,False,October 2026 WEO secondary,,,2026-12-13
+PNG,Papua New Guinea,36.296,52.269,,,,,False,October 2026 WEO secondary,,,2026-12-13
+MDA,Moldova,22.223,49.567,,,,,False,October 2026 WEO secondary,,,2026-12-13
+MLT,Malta,30.508,46.813,,,,,False,October 2026 WEO secondary,,,2026-12-13
+BRN,Brunei,18.873,45.554,,,,,False,October 2026 WEO secondary,,,2026-12-13
+COG,Republic of the Congo,19.115,45.476,,,,,False,October 2026 WEO secondary,,,2026-12-13
+MWI,Malawi,18.309,45.014,,,,,False,October 2026 WEO secondary,,,2026-12-13
+MUS,Mauritius,16.944,43.92,,,,,False,October 2026 WEO secondary,,,2026-12-13
+MRT,Mauritania,14.264,43.66,,,,,False,October 2026 WEO secondary,,,2026-12-13
+NAM,Namibia,17.938,39.091,,,,,False,October 2026 WEO secondary,,,2026-12-13
+JAM,Jamaica,23.906,38.991,,,,,False,October 2026 WEO secondary,,,2026-12-13
+HTI,Haiti,39.389,38.251,,,,,False,October 2026 WEO secondary,,,2026-12-13
+TGO,Togo,13.141,37.956,,,,,False,October 2026 WEO secondary,,,2026-12-13
+SLE,Sierra Leone,8.52,35.399,,,,,False,October 2026 WEO secondary,,,2026-12-13
+SOM,Somalia,14.82,34.464,,,,,False,October 2026 WEO secondary,,,2026-12-13
+XKX,Kosovo,14.154,34.408,,,,,False,October 2026 WEO secondary,,,2026-12-13
+ISL,Iceland,42.772,33.036,,,,,False,October 2026 WEO secondary,,,2026-12-13
+GNQ,Equatorial Guinea,14.28,31.781,,,,,False,October 2026 WEO secondary,,,2026-12-13
+YEM,Yemen,10.982,30.433,,,,,False,October 2026 WEO secondary,,,2026-12-13
+PSE,West Bank and Gaza,17.167,27.063,,,,,False,October 2026 WEO secondary,,,2026-12-13
+MNE,Montenegro,10.123,22.833,,,,,False,October 2026 WEO secondary,,,2026-12-13
+BHS,Bahamas,18.279,19.691,,,,,False,October 2026 WEO secondary,,,2026-12-13
+SSD,South Sudan,7.983,19.674,,,,,False,October 2026 WEO secondary,,,2026-12-13
+SWZ,Eswatini,6.054,16.982,,,,,False,October 2026 WEO secondary,,,2026-12-13
+BTN,Bhutan,3.909,16.111,,,,,False,October 2026 WEO secondary,,,2026-12-13
+FJI,Fiji,6.568,16.005,,,,,False,October 2026 WEO secondary,,,2026-12-13
+SUR,Suriname,5.981,15.808,,,,,False,October 2026 WEO secondary,,,2026-12-13
+MDV,Maldives,8.148,15.786,,,,,False,October 2026 WEO secondary,,,2026-12-13
+BDI,Burundi,7.606,15.443,,,,,False,October 2026 WEO secondary,,,2026-12-13
+LBR,Liberia,5.715,12.371,,,,,False,October 2026 WEO secondary,,,2026-12-13
+CAF,Central African Republic,5.079,12.365,,,,,False,October 2026 WEO secondary,,,2026-12-13
+GMB,Gambia,3.018,11.387,,,,,False,October 2026 WEO secondary,,,2026-12-13
+DJI,Djibouti,4.87,10.754,,,,,False,October 2026 WEO secondary,,,2026-12-13
+LIE,Liechtenstein,9.592,8.284,,,,,False,October 2026 WEO secondary,,,2026-12-13
+LSO,Lesotho,3.102,7.945,,,,,False,October 2026 WEO secondary,,,2026-12-13
+BRB,Barbados,8.256,7.699,,,,,False,October 2026 WEO secondary,,,2026-12-13
+TLS,Timor-Leste,2.17,7.548,,,,,False,October 2026 WEO secondary,,,2026-12-13
+GNB,Guinea-Bissau,2.944,7.239,,,,,False,October 2026 WEO secondary,,,2026-12-13
+CPV,Cabo Verde,3.389,6.961,,,,,False,October 2026 WEO secondary,,,2026-12-13
+AND,Andorra,4.916,6.947,,,,,False,October 2026 WEO secondary,,,2026-12-13
+BLZ,Belize,3.444,6.657,,,,,False,October 2026 WEO secondary,,,2026-12-13
+ABW,Aruba,4.679,6.458,,,,,False,October 2026 WEO secondary,,,2026-12-13
+LCA,Saint Lucia,2.757,5.403,,,,,False,October 2026 WEO secondary,,,2026-12-13
+SYC,Seychelles,2.366,4.593,,,,,False,October 2026 WEO secondary,,,2026-12-13
+COM,Comoros,1.728,3.899,,,,,False,October 2026 WEO secondary,,,2026-12-13
+ATG,Antigua and Barbuda,2.391,3.506,,,,,False,October 2026 WEO secondary,,,2026-12-13
+SMR,San Marino,2.434,3.014,,,,,False,October 2026 WEO secondary,,,2026-12-13
+GRD,Grenada,1.554,2.721,,,,,False,October 2026 WEO secondary,,,2026-12-13
+VCT,Saint Vincent and the Grenadines,1.27,2.421,,,,,False,October 2026 WEO secondary,,,2026-12-13
+SLB,Solomon Islands,1.866,2.218,,,,,False,October 2026 WEO secondary,,,2026-12-13
+WSM,Samoa,1.347,1.853,,,,,False,October 2026 WEO secondary,,,2026-12-13
+KNA,Saint Kitts and Nevis,1.147,1.816,,,,,False,October 2026 WEO secondary,,,2026-12-13
+STP,Sao Tome and Principe,1.123,1.593,,,,,False,October 2026 WEO secondary,,,2026-12-13
+DMA,Dominica,0.788,1.564,,,,,False,October 2026 WEO secondary,,,2026-12-13
+VUT,Vanuatu,1.386,1.416,,,,,False,October 2026 WEO secondary,,,2026-12-13
+TON,Tonga,0.727,0.855,,,,,False,October 2026 WEO secondary,,,2026-12-13
+KIR,Kiribati,0.402,0.517,,,,,False,October 2026 WEO secondary,,,2026-12-13
+FSM,Micronesia,0.531,0.491,,,,,False,October 2026 WEO secondary,,,2026-12-13
+PLW,Palau,0.373,0.365,,,,,False,October 2026 WEO secondary,,,2026-12-13
+MHL,Marshall Islands,0.338,0.297,,,,,False,October 2026 WEO secondary,,,2026-12-13
+NRU,Nauru,0.196,0.151,,,,,False,October 2026 WEO secondary,,,2026-12-13
+TUV,Tuvalu,0.083,0.071,,,,,False,October 2026 WEO secondary,,,2026-12-13

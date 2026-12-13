@@ -1,0 +1,5442 @@
+{
+  "hist": [
+    {
+      "year": 1951,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 5.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1952,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 6.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1953,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 6.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1954,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 6.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1955,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 6.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1956,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 6.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1957,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 6.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1958,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 6.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1959,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 5.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1960,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 5.3,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1961,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 4.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1962,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 4.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1963,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 4.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1964,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 4.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1965,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 5.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1966,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 5.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1967,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1968,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 4.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1969,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 4.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1970,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 5.2,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1971,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 5.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1972,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 5.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1973,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 5.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1974,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 5.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1975,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 5.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1976,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 5.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1977,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 5.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1978,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 5.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1979,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 5.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1980,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 5.9,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1981,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1982,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 6.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1983,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 6.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1984,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 7.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1985,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 7.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1986,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 7.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1987,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 8.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1988,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 8.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1989,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1990,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 7.9,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1991,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1992,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 8.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1993,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1994,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 9.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1995,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 9.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1996,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 9.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1997,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 9.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1998,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 9.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1999,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 9.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2000,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 9.9,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2001,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 10.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2002,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 10.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2003,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 10.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2004,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 11.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2005,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 11.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2006,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 12.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2007,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 12.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2008,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 12.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2009,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 13.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2010,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 14.3,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2011,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 14.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2012,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 15.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2013,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 15.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2014,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 16.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2015,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 17.1,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2016,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 17.7,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2017,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 18.2,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2018,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 18.8,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2019,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 19.3,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2020,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 20.4,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2021,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 20.8,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2022,
+      "iso3": "CHN",
+      "world_ppp_gdp_share_pct": 20.7,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1951,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 27.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1952,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 27.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1953,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 27,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1954,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 26.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1955,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 26.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1956,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 25.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1957,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 25.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1958,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 24.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1959,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 25,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1960,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 24.5,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1961,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 24.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1962,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 24.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1963,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 24.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1964,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 24,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1965,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 24.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1966,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 24.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1967,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 24.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1968,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 24.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1969,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 23.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1970,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 22.4,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1971,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 22.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1972,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 22.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1973,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 22.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1974,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1975,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1976,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1977,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1978,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1979,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1980,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.1,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1981,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1982,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 20.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1983,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 20.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1984,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1985,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1986,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1987,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1988,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1989,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1990,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.5,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1991,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1992,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1993,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1994,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1995,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1996,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1997,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1998,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1999,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2000,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.6,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2001,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 21.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2002,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 20.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2003,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 20.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2004,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 20.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2005,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 19.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2006,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 19.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2007,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 18.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2008,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 18,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2009,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 17.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2010,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 17,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2011,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 16.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2012,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 16.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2013,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 16.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2014,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 15.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2015,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 15.8,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2016,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 15.6,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2017,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 15.4,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2018,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 15.3,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2019,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 15.2,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2020,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 15.2,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2021,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 15.2,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2022,
+      "iso3": "USA",
+      "world_ppp_gdp_share_pct": 15,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1951,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1952,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1953,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1954,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1955,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1956,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1957,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1958,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1959,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1960,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.9,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1961,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1962,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1963,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1964,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1965,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1966,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1967,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1968,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1969,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1970,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.4,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1971,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1972,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1973,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1974,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1975,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1976,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1977,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1978,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1979,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1980,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.2,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1981,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1982,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1983,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1984,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1985,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1986,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1987,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1988,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1989,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 3.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1990,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 4.1,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1991,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1992,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 4.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1993,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 4.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1994,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 4.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1995,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 4.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1996,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 4.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1997,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 4.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1998,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 4.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1999,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 4.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2000,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 4.7,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2001,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 4.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2002,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 4.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2003,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 4.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2004,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2005,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 5.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2006,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 5.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2007,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 5.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2008,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 5.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2009,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 5.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2010,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 6,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2011,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 6.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2012,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 6.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2013,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 6.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2014,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 6.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2015,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 6.9,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2016,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 7.3,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2017,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 7.5,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2018,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 7.7,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2019,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 7.9,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2020,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 7.5,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2021,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 7.8,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2022,
+      "iso3": "IND",
+      "world_ppp_gdp_share_pct": 8.1,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1951,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 6.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1952,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1953,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 5.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1954,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1955,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 5.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1956,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 5.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1957,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 5.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1958,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 5.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1959,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 5.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1960,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 5.4,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1961,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 5.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1962,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 5.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1963,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 5.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1964,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1965,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 4.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1966,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 4.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1967,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 4.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1968,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 4.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1969,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 4.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1970,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 4.4,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1971,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 4.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1972,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 4.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1973,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 4.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1974,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 4.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1975,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1976,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1977,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1978,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1979,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1980,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.6,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1981,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1982,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1983,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1984,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1985,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1986,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1987,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1988,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1989,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1990,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.5,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1991,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1992,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1993,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1994,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1995,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1996,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1997,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1998,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1999,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2000,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.2,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2001,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2002,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2003,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2004,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2005,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 2.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2006,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 2.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2007,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 2.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2008,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 2.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2009,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 2.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2010,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 2.4,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2011,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 2.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2012,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 2.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2013,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 2.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2014,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 2.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2015,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 2.3,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2016,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 2.2,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2017,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 2.2,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2018,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 2.2,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2019,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 2.1,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2020,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 2,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2021,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 2,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2022,
+      "iso3": "GBR",
+      "world_ppp_gdp_share_pct": 2,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1951,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 5.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1952,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 5.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1953,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 5.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1954,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 5.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1955,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 5.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1956,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 6.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1957,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 6.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1958,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 6.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1959,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 6.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1960,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 6.7,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1961,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 6.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1962,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 6.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1963,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 6.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1964,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 6.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1965,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 6.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1966,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 6.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1967,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 6.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1968,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 6.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1969,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 6.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1970,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 6.1,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1971,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 6.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1972,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1973,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 5.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1974,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 5.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1975,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 5.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1976,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 5.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1977,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 5.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1978,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 5.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1979,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 5.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1980,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 5.5,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1981,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 5.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1982,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 5.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1983,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 5.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1984,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 5.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1985,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 5.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1986,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 5.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1987,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 4.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1988,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 4.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1989,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 4.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1990,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 4.7,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1991,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 4.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1992,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 4.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1993,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 4.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1994,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 4.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1995,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 4.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1996,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 4.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1997,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 4.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1998,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 4.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1999,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 4.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2000,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 4.5,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2001,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 4.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2002,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 4.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2003,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 4.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2004,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 4.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2005,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2006,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2007,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 3.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2008,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 3.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2009,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 3.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2010,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 3.7,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2011,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 3.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2012,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 3.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2013,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 3.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2014,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 3.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2015,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 3.4,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2016,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 3.4,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2017,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 3.3,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2018,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 3.2,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2019,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 3.2,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2020,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 3.2,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2021,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 3,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2022,
+      "iso3": "DEU",
+      "world_ppp_gdp_share_pct": 3,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1951,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1952,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1953,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 3.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1954,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1955,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1956,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1957,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1958,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1959,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1960,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.1,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1961,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1962,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1963,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1964,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1965,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1966,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1967,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1968,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1969,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1970,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.3,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1971,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1972,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1973,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1974,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1975,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1976,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1977,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1978,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1979,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1980,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.1,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1981,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1982,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1983,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1984,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 3.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1985,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 3.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1986,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 3.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1987,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 3.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1988,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 3.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1989,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 3.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1990,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 3.8,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1991,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 3.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1992,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 3.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1993,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 3.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1994,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 3.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1995,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 3.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1996,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 3.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1997,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 3.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1998,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 3.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1999,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 3.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2000,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 3.4,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2001,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 3.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2002,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 3.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2003,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 3.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2004,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 3.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2005,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2006,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 2.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2007,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 2.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2008,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 2.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2009,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 2.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2010,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 2.6,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2011,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 2.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2012,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 2.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2013,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 2.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2014,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 2.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2015,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 2.3,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2016,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 2.3,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2017,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 2.2,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2018,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 2.2,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2019,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 2.2,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2020,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 2.1,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2021,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 2.1,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2022,
+      "iso3": "FRA",
+      "world_ppp_gdp_share_pct": 2.1,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1951,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 3.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1952,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 3.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1953,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 3.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1954,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 3.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1955,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 3.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1956,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 3.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1957,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 3.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1958,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1959,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 4.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1960,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 4.5,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1961,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 4.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1962,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1963,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 5.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1964,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 5.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1965,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 5.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1966,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 5.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1967,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 6.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1968,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 6.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1969,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1970,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 7.4,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1971,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 7.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1972,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 7.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1973,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 7.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1974,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 7.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1975,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 7.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1976,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 7.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1977,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 7.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1978,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 7.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1979,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 7.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1980,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 7.8,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1981,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 7.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1982,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 8.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1983,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1984,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1985,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 8.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1986,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1987,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1988,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 8.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1989,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 8.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1990,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 8.6,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1991,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 8.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1992,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 8.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1993,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 8.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1994,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 8.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1995,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 8.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1996,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1997,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 7.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1998,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 7.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1999,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 7.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2000,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 7,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2001,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 6.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2002,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 6.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2003,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 6.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2004,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 6.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2005,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2006,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 5.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2007,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 5.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2008,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 5.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2009,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 5.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2010,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 5,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2011,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 4.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2012,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 4.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2013,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 4.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2014,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 4.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2015,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 4.4,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2016,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 4.3,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2017,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 4.2,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2018,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 4.1,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2019,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 4,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2020,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 3.9,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2021,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 3.8,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2022,
+      "iso3": "JPN",
+      "world_ppp_gdp_share_pct": 3.7,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1951,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 3.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1952,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 4.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1953,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 4.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1954,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 4.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1955,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 4.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1956,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 4.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1957,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 4.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1958,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 4.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1959,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 4.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1960,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1961,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1962,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1963,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1964,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1965,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1966,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1967,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1968,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1969,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1970,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5.5,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1971,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1972,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1973,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1974,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1975,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1976,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1977,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1978,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1979,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1980,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5.3,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1981,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1982,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1983,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1984,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1985,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 4.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1986,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 4.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1987,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 4.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1988,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 4.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1989,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 4.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1990,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 4.3,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1991,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 4.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1992,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 3.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1993,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 3.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1994,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 2.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1995,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 2.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1996,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 2.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1997,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 2.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1998,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 2.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 1999,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 2.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2000,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 2.6,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2001,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 2.7,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2002,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 2.8,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2003,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 2.9,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2004,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 3.1,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2005,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 3.2,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2006,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 3.3,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2007,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 3.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2008,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 3.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2009,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 3.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2010,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 3.5,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2011,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 3.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2012,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 3.6,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2013,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 3.5,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2014,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 3.4,
+      "denominator_status": "secondary reconstructed denominator",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2015,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 3.2,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2016,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 3.1,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2017,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 3.1,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2018,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 3.1,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2019,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 3,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2020,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 3,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2021,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 3,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    },
+    {
+      "year": 2022,
+      "iso3": "RUS",
+      "world_ppp_gdp_share_pct": 2.9,
+      "denominator_status": "published benchmark",
+      "territorial_basis": "fixed modern borders",
+      "source_url": "https://chinainfigures.com/indicators/world-gdp-share-ppp/"
+    }
+  ],
+  "quota": [
+    {
+      "iso3": "USA",
+      "nominal_1990": 26.2,
+      "nominal_2021": 24.2,
+      "ppp_1990": 20.3,
+      "ppp_2021": 15.7,
+      "quota_1990": 20.04,
+      "quota_2023": 17.43,
+      "nominal_change_pp": -2,
+      "nominal_gap_1990": -6.16,
+      "nominal_gap_later": -6.77,
+      "ppp_change_pp": -4.6,
+      "ppp_gap_1990": -0.26,
+      "ppp_gap_later": 1.73,
+      "quota_change_pp": -2.61,
+      "source_url": "https://research.nus.edu.sg/eai/wp-content/uploads/2020/11/5_Srinivas.pdf"
+    },
+    {
+      "iso3": "CHN",
+      "nominal_1990": 1.6,
+      "nominal_2021": 18.4,
+      "ppp_1990": 3.8,
+      "ppp_2021": 18.6,
+      "quota_1990": 2.67,
+      "quota_2023": 6.4,
+      "nominal_change_pp": 16.8,
+      "nominal_gap_1990": 1.07,
+      "nominal_gap_later": -12,
+      "ppp_change_pp": 14.8,
+      "ppp_gap_1990": -1.13,
+      "ppp_gap_later": -12.2,
+      "quota_change_pp": 3.73,
+      "source_url": "https://research.nus.edu.sg/eai/wp-content/uploads/2020/11/5_Srinivas.pdf"
+    },
+    {
+      "iso3": "JPN",
+      "nominal_1990": 13.8,
+      "nominal_2021": 5.1,
+      "ppp_1990": 8.4,
+      "ppp_2021": 3.6,
+      "quota_1990": 4.7,
+      "quota_2023": 6.47,
+      "nominal_change_pp": -8.7,
+      "nominal_gap_1990": -9.1,
+      "nominal_gap_later": 1.37,
+      "ppp_change_pp": -4.8,
+      "ppp_gap_1990": -3.7,
+      "ppp_gap_later": 2.87,
+      "quota_change_pp": 1.77,
+      "source_url": "https://research.nus.edu.sg/eai/wp-content/uploads/2020/11/5_Srinivas.pdf"
+    },
+    {
+      "iso3": "DEU",
+      "nominal_1990": 7.8,
+      "nominal_2021": 4.4,
+      "ppp_1990": 5.3,
+      "ppp_2021": 3.3,
+      "quota_1990": 6.04,
+      "quota_2023": 5.6,
+      "nominal_change_pp": -3.4,
+      "nominal_gap_1990": -1.76,
+      "nominal_gap_later": 1.2,
+      "ppp_change_pp": -2,
+      "ppp_gap_1990": 0.74,
+      "ppp_gap_later": 2.3,
+      "quota_change_pp": -0.44,
+      "source_url": "https://research.nus.edu.sg/eai/wp-content/uploads/2020/11/5_Srinivas.pdf"
+    },
+    {
+      "iso3": "IND",
+      "nominal_1990": 1.4,
+      "nominal_2021": 3.3,
+      "ppp_1990": 3.6,
+      "ppp_2021": 7,
+      "quota_1990": 2.5,
+      "quota_2023": 2.75,
+      "nominal_change_pp": 1.9,
+      "nominal_gap_1990": 1.1,
+      "nominal_gap_later": -0.55,
+      "ppp_change_pp": 3.4,
+      "ppp_gap_1990": -1.1,
+      "ppp_gap_later": -4.25,
+      "quota_change_pp": 0.25,
+      "source_url": "https://research.nus.edu.sg/eai/wp-content/uploads/2020/11/5_Srinivas.pdf"
+    },
+    {
+      "iso3": "GBR",
+      "nominal_1990": 4.8,
+      "nominal_2021": 3.2,
+      "ppp_1990": 3.3,
+      "ppp_2021": 2.3,
+      "quota_1990": 6.93,
+      "quota_2023": 4.23,
+      "nominal_change_pp": -1.6,
+      "nominal_gap_1990": 2.13,
+      "nominal_gap_later": 1.03,
+      "ppp_change_pp": -1,
+      "ppp_gap_1990": 3.63,
+      "ppp_gap_later": 1.93,
+      "quota_change_pp": -2.7,
+      "source_url": "https://research.nus.edu.sg/eai/wp-content/uploads/2020/11/5_Srinivas.pdf"
+    },
+    {
+      "iso3": "FRA",
+      "nominal_1990": 5.6,
+      "nominal_2021": 3.1,
+      "ppp_1990": 3.5,
+      "ppp_2021": 2.4,
+      "quota_1990": 5.01,
+      "quota_2023": 4.23,
+      "nominal_change_pp": -2.5,
+      "nominal_gap_1990": -0.59,
+      "nominal_gap_later": 1.13,
+      "ppp_change_pp": -1.1,
+      "ppp_gap_1990": 1.51,
+      "ppp_gap_later": 1.83,
+      "quota_change_pp": -0.78,
+      "source_url": "https://research.nus.edu.sg/eai/wp-content/uploads/2020/11/5_Srinivas.pdf"
+    },
+    {
+      "iso3": "RUS",
+      "nominal_1990": 2.3,
+      "nominal_2021": 1.8,
+      "ppp_1990": 4,
+      "ppp_2021": 3.3,
+      "quota_1990": null,
+      "quota_2023": 2.71,
+      "nominal_change_pp": -0.5,
+      "nominal_gap_1990": null,
+      "nominal_gap_later": 0.91,
+      "ppp_change_pp": -0.7,
+      "ppp_gap_1990": null,
+      "ppp_gap_later": -0.59,
+      "quota_change_pp": null,
+      "source_url": "https://research.nus.edu.sg/eai/wp-content/uploads/2020/11/5_Srinivas.pdf"
+    },
+    {
+      "iso3": "BRA",
+      "nominal_1990": 1.7,
+      "nominal_2021": 1.7,
+      "ppp_1990": 3.4,
+      "ppp_2021": 2.4,
+      "quota_1990": 1.6,
+      "quota_2023": 2.32,
+      "nominal_change_pp": 0,
+      "nominal_gap_1990": -0.1,
+      "nominal_gap_later": 0.62,
+      "ppp_change_pp": -1,
+      "ppp_gap_1990": -1.8,
+      "ppp_gap_later": -0.08,
+      "quota_change_pp": 0.72,
+      "source_url": "https://research.nus.edu.sg/eai/wp-content/uploads/2020/11/5_Srinivas.pdf"
+    },
+    {
+      "iso3": "ZAF",
+      "nominal_1990": 0.5,
+      "nominal_2021": 0.4,
+      "ppp_1990": 0.9,
+      "ppp_2021": 0.6,
+      "quota_1990": 1,
+      "quota_2023": 0.64,
+      "nominal_change_pp": -0.1,
+      "nominal_gap_1990": 0.5,
+      "nominal_gap_later": 0.24,
+      "ppp_change_pp": -0.3,
+      "ppp_gap_1990": 0.1,
+      "ppp_gap_later": 0.04,
+      "quota_change_pp": -0.36,
+      "source_url": "https://research.nus.edu.sg/eai/wp-content/uploads/2020/11/5_Srinivas.pdf"
+    }
+  ],
+  "votes": [
+    {
+      "year": 1971,
+      "aus": 1.63,
+      "aus_lo": 1.43,
+      "aus_hi": 1.82,
+      "chn": -0.74,
+      "chn_lo": -1.43,
+      "chn_hi": -0.13,
+      "absolute_gap": 2.37,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1972,
+      "aus": 0.96,
+      "aus_lo": 0.74,
+      "aus_hi": 1.16,
+      "chn": -0.48,
+      "chn_lo": -1.01,
+      "chn_hi": 0.04,
+      "absolute_gap": 1.44,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1973,
+      "aus": 0.64,
+      "aus_lo": 0.38,
+      "aus_hi": 0.87,
+      "chn": -0.09,
+      "chn_lo": -0.55,
+      "chn_hi": 0.34,
+      "absolute_gap": 0.73,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1974,
+      "aus": 0.97,
+      "aus_lo": 0.75,
+      "aus_hi": 1.17,
+      "chn": -0.88,
+      "chn_lo": -1.49,
+      "chn_hi": -0.33,
+      "absolute_gap": 1.85,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1975,
+      "aus": 1.23,
+      "aus_lo": 1.03,
+      "aus_hi": 1.44,
+      "chn": -0.2,
+      "chn_lo": -0.56,
+      "chn_hi": 0.11,
+      "absolute_gap": 1.43,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1976,
+      "aus": 1.36,
+      "aus_lo": 1.17,
+      "aus_hi": 1.55,
+      "chn": -0.99,
+      "chn_lo": -1.34,
+      "chn_hi": -0.64,
+      "absolute_gap": 2.35,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1977,
+      "aus": 1.46,
+      "aus_lo": 1.29,
+      "aus_hi": 1.63,
+      "chn": -0.84,
+      "chn_lo": -1.38,
+      "chn_hi": -0.33,
+      "absolute_gap": 2.3,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1978,
+      "aus": 1.66,
+      "aus_lo": 1.48,
+      "aus_hi": 1.84,
+      "chn": -0.12,
+      "chn_lo": -0.51,
+      "chn_hi": 0.18,
+      "absolute_gap": 1.78,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1979,
+      "aus": 1.46,
+      "aus_lo": 1.33,
+      "aus_hi": 1.59,
+      "chn": -0.11,
+      "chn_lo": -0.36,
+      "chn_hi": 0.13,
+      "absolute_gap": 1.57,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1980,
+      "aus": 1.44,
+      "aus_lo": 1.3,
+      "aus_hi": 1.58,
+      "chn": -0.02,
+      "chn_lo": -0.25,
+      "chn_hi": 0.18,
+      "absolute_gap": 1.46,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1981,
+      "aus": 1.44,
+      "aus_lo": 1.31,
+      "aus_hi": 1.58,
+      "chn": -0.08,
+      "chn_lo": -0.27,
+      "chn_hi": 0.11,
+      "absolute_gap": 1.52,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1982,
+      "aus": 1.38,
+      "aus_lo": 1.27,
+      "aus_hi": 1.5,
+      "chn": 0.14,
+      "chn_lo": -0.01,
+      "chn_hi": 0.27,
+      "absolute_gap": 1.24,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1983,
+      "aus": 1.31,
+      "aus_lo": 1.2,
+      "aus_hi": 1.43,
+      "chn": 0.18,
+      "chn_lo": 0.05,
+      "chn_hi": 0.32,
+      "absolute_gap": 1.13,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1984,
+      "aus": 1.23,
+      "aus_lo": 1.11,
+      "aus_hi": 1.33,
+      "chn": 0.19,
+      "chn_lo": 0.07,
+      "chn_hi": 0.32,
+      "absolute_gap": 1.04,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1985,
+      "aus": 1.24,
+      "aus_lo": 1.13,
+      "aus_hi": 1.35,
+      "chn": 0.2,
+      "chn_lo": 0.06,
+      "chn_hi": 0.32,
+      "absolute_gap": 1.04,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1986,
+      "aus": 1.3,
+      "aus_lo": 1.19,
+      "aus_hi": 1.42,
+      "chn": 0.18,
+      "chn_lo": 0.05,
+      "chn_hi": 0.31,
+      "absolute_gap": 1.12,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1987,
+      "aus": 1.25,
+      "aus_lo": 1.13,
+      "aus_hi": 1.37,
+      "chn": 0.17,
+      "chn_lo": 0.01,
+      "chn_hi": 0.32,
+      "absolute_gap": 1.08,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1988,
+      "aus": 1.16,
+      "aus_lo": 1.04,
+      "aus_hi": 1.27,
+      "chn": 0.01,
+      "chn_lo": -0.17,
+      "chn_hi": 0.19,
+      "absolute_gap": 1.15,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1989,
+      "aus": 1.09,
+      "aus_lo": 0.96,
+      "aus_hi": 1.22,
+      "chn": -0.04,
+      "chn_lo": -0.26,
+      "chn_hi": 0.17,
+      "absolute_gap": 1.13,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1990,
+      "aus": 0.98,
+      "aus_lo": 0.84,
+      "aus_hi": 1.13,
+      "chn": -0.12,
+      "chn_lo": -0.37,
+      "chn_hi": 0.09,
+      "absolute_gap": 1.1,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1991,
+      "aus": 1.14,
+      "aus_lo": 0.98,
+      "aus_hi": 1.3,
+      "chn": -0.39,
+      "chn_lo": -0.7,
+      "chn_hi": -0.1,
+      "absolute_gap": 1.53,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1992,
+      "aus": 1.12,
+      "aus_lo": 0.95,
+      "aus_hi": 1.29,
+      "chn": -0.63,
+      "chn_lo": -0.95,
+      "chn_hi": -0.32,
+      "absolute_gap": 1.75,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1993,
+      "aus": 0.84,
+      "aus_lo": 0.66,
+      "aus_hi": 1.01,
+      "chn": -1.42,
+      "chn_lo": -1.78,
+      "chn_hi": -1.03,
+      "absolute_gap": 2.26,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1994,
+      "aus": 0.99,
+      "aus_lo": 0.79,
+      "aus_hi": 1.19,
+      "chn": -1.52,
+      "chn_lo": -1.9,
+      "chn_hi": -1.14,
+      "absolute_gap": 2.51,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1995,
+      "aus": 0.7,
+      "aus_lo": 0.51,
+      "aus_hi": 0.89,
+      "chn": -1.65,
+      "chn_lo": -2.01,
+      "chn_hi": -1.3,
+      "absolute_gap": 2.35,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1996,
+      "aus": 0.83,
+      "aus_lo": 0.65,
+      "aus_hi": 1.01,
+      "chn": -1.22,
+      "chn_lo": -1.57,
+      "chn_hi": -0.86,
+      "absolute_gap": 2.05,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1997,
+      "aus": 1.04,
+      "aus_lo": 0.85,
+      "aus_hi": 1.23,
+      "chn": -1.21,
+      "chn_lo": -1.54,
+      "chn_hi": -0.89,
+      "absolute_gap": 2.25,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1998,
+      "aus": 1,
+      "aus_lo": 0.79,
+      "aus_hi": 1.21,
+      "chn": -0.39,
+      "chn_lo": -0.62,
+      "chn_hi": -0.16,
+      "absolute_gap": 1.39,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 1999,
+      "aus": 0.88,
+      "aus_lo": 0.69,
+      "aus_hi": 1.07,
+      "chn": -0.6,
+      "chn_lo": -0.85,
+      "chn_hi": -0.34,
+      "absolute_gap": 1.48,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2000,
+      "aus": 0.9,
+      "aus_lo": 0.7,
+      "aus_hi": 1.11,
+      "chn": -0.73,
+      "chn_lo": -1.02,
+      "chn_hi": -0.46,
+      "absolute_gap": 1.63,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2001,
+      "aus": 1,
+      "aus_lo": 0.82,
+      "aus_hi": 1.19,
+      "chn": -0.55,
+      "chn_lo": -0.81,
+      "chn_hi": -0.31,
+      "absolute_gap": 1.55,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2002,
+      "aus": 1.21,
+      "aus_lo": 1.03,
+      "aus_hi": 1.39,
+      "chn": -0.64,
+      "chn_lo": -0.93,
+      "chn_hi": -0.36,
+      "absolute_gap": 1.85,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2003,
+      "aus": 1.25,
+      "aus_lo": 1.07,
+      "aus_hi": 1.44,
+      "chn": -0.92,
+      "chn_lo": -1.24,
+      "chn_hi": -0.64,
+      "absolute_gap": 2.17,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2004,
+      "aus": 1.36,
+      "aus_lo": 1.18,
+      "aus_hi": 1.53,
+      "chn": -0.75,
+      "chn_lo": -1.1,
+      "chn_hi": -0.44,
+      "absolute_gap": 2.11,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2005,
+      "aus": 1.34,
+      "aus_lo": 1.18,
+      "aus_hi": 1.52,
+      "chn": -0.68,
+      "chn_lo": -0.94,
+      "chn_hi": -0.44,
+      "absolute_gap": 2.02,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2006,
+      "aus": 1.51,
+      "aus_lo": 1.36,
+      "aus_hi": 1.66,
+      "chn": -0.73,
+      "chn_lo": -1.01,
+      "chn_hi": -0.47,
+      "absolute_gap": 2.24,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2007,
+      "aus": 1.42,
+      "aus_lo": 1.25,
+      "aus_hi": 1.59,
+      "chn": -0.5,
+      "chn_lo": -0.73,
+      "chn_hi": -0.29,
+      "absolute_gap": 1.92,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2008,
+      "aus": 1.31,
+      "aus_lo": 1.15,
+      "aus_hi": 1.47,
+      "chn": -0.6,
+      "chn_lo": -0.86,
+      "chn_hi": -0.36,
+      "absolute_gap": 1.91,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2009,
+      "aus": 1.27,
+      "aus_lo": 1.08,
+      "aus_hi": 1.46,
+      "chn": -0.57,
+      "chn_lo": -0.8,
+      "chn_hi": -0.35,
+      "absolute_gap": 1.84,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2010,
+      "aus": 1.29,
+      "aus_lo": 1.1,
+      "aus_hi": 1.47,
+      "chn": -0.85,
+      "chn_lo": -1.14,
+      "chn_hi": -0.57,
+      "absolute_gap": 2.14,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2011,
+      "aus": 1.19,
+      "aus_lo": 0.99,
+      "aus_hi": 1.37,
+      "chn": -0.57,
+      "chn_lo": -0.81,
+      "chn_hi": -0.34,
+      "absolute_gap": 1.76,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2012,
+      "aus": 1.23,
+      "aus_lo": 1.05,
+      "aus_hi": 1.42,
+      "chn": -0.9,
+      "chn_lo": -1.15,
+      "chn_hi": -0.65,
+      "absolute_gap": 2.13,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2013,
+      "aus": 1.25,
+      "aus_lo": 1.06,
+      "aus_hi": 1.44,
+      "chn": -0.6,
+      "chn_lo": -0.82,
+      "chn_hi": -0.37,
+      "absolute_gap": 1.85,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2014,
+      "aus": 1.32,
+      "aus_lo": 1.15,
+      "aus_hi": 1.5,
+      "chn": -0.81,
+      "chn_lo": -1.06,
+      "chn_hi": -0.56,
+      "absolute_gap": 2.13,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2015,
+      "aus": 1.18,
+      "aus_lo": 1.01,
+      "aus_hi": 1.34,
+      "chn": -0.26,
+      "chn_lo": -0.45,
+      "chn_hi": -0.11,
+      "absolute_gap": 1.44,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2016,
+      "aus": 1.2,
+      "aus_lo": 1.03,
+      "aus_hi": 1.37,
+      "chn": -0.49,
+      "chn_lo": -0.69,
+      "chn_hi": -0.29,
+      "absolute_gap": 1.69,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2017,
+      "aus": 1.15,
+      "aus_lo": 0.99,
+      "aus_hi": 1.32,
+      "chn": -0.31,
+      "chn_lo": -0.49,
+      "chn_hi": -0.14,
+      "absolute_gap": 1.46,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2018,
+      "aus": 1.35,
+      "aus_lo": 1.19,
+      "aus_hi": 1.51,
+      "chn": -0.51,
+      "chn_lo": -0.69,
+      "chn_hi": -0.34,
+      "absolute_gap": 1.86,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2019,
+      "aus": 1.32,
+      "aus_lo": 1.19,
+      "aus_hi": 1.48,
+      "chn": -0.45,
+      "chn_lo": -0.63,
+      "chn_hi": -0.27,
+      "absolute_gap": 1.77,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2020,
+      "aus": 1.28,
+      "aus_lo": 1.12,
+      "aus_hi": 1.43,
+      "chn": -0.59,
+      "chn_lo": -0.79,
+      "chn_hi": -0.38,
+      "absolute_gap": 1.87,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2021,
+      "aus": 1.3,
+      "aus_lo": 1.14,
+      "aus_hi": 1.48,
+      "chn": -0.41,
+      "chn_lo": -0.58,
+      "chn_hi": -0.24,
+      "absolute_gap": 1.71,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2022,
+      "aus": 1.21,
+      "aus_lo": 1.04,
+      "aus_hi": 1.38,
+      "chn": -1.07,
+      "chn_lo": -1.26,
+      "chn_hi": -0.88,
+      "absolute_gap": 2.28,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2023,
+      "aus": 1.17,
+      "aus_lo": 1.01,
+      "aus_hi": 1.33,
+      "chn": -0.85,
+      "chn_lo": -1.02,
+      "chn_hi": -0.68,
+      "absolute_gap": 2.02,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    },
+    {
+      "year": 2024,
+      "aus": 1.04,
+      "aus_lo": 0.91,
+      "aus_hi": 1.19,
+      "chn": -0.86,
+      "chn_lo": -1.02,
+      "chn_hi": -0.7,
+      "absolute_gap": 1.9,
+      "source_url": "https://nationsrelations.org/p/aus-chn"
+    }
+  ],
+  "trade": [
+    {
+      "source": "WITS",
+      "reporter": "AUS",
+      "partner": "CHN",
+      "year": 2000,
+      "import_share_pct": 7.78,
+      "export_share_pct": 5.45,
+      "imports_usd_m": 5569,
+      "exports_usd_m": 3474,
+      "source_url": "https://wits.worldbank.org/CountryProfile/en/Country/AUS/Year/2000/Summarytext",
+      "note": "Reported shares and rounded USD millions"
+    },
+    {
+      "source": "WITS",
+      "reporter": "AUS",
+      "partner": "CHN",
+      "year": 2010,
+      "import_share_pct": 18.84,
+      "export_share_pct": 25.34,
+      "imports_usd_m": 38004,
+      "exports_usd_m": 53740,
+      "source_url": "https://wits.worldbank.org/CountryProfile/en/Country/AUS/Year/2010/Summarytext",
+      "note": "Reported shares and rounded USD millions"
+    },
+    {
+      "source": "WITS",
+      "reporter": "AUS",
+      "partner": "CHN",
+      "year": 2020,
+      "import_share_pct": 28.64,
+      "export_share_pct": 37.47,
+      "imports_usd_m": 60208,
+      "exports_usd_m": 92619,
+      "source_url": "https://wits.worldbank.org/CountryProfile/en/Country/AUS/Year/2020/Summarytext",
+      "note": "Reported shares and rounded USD millions"
+    },
+    {
+      "source": "WITS",
+      "reporter": "AUS",
+      "partner": "CHN",
+      "year": 2023,
+      "import_share_pct": 24.95,
+      "export_share_pct": 32.56,
+      "imports_usd_m": 71821,
+      "exports_usd_m": 120219,
+      "source_url": "https://wits.worldbank.org/CountryProfile/en/Country/AUS/Year/2023/Summarytext",
+      "note": "Reported shares and rounded USD millions"
+    }
+  ],
+  "names": {
+    "CHN": "China",
+    "USA": "United States",
+    "IND": "India",
+    "GBR": "United Kingdom",
+    "DEU": "Germany",
+    "FRA": "France",
+    "JPN": "Japan",
+    "RUS": "Russia",
+    "BRA": "Brazil",
+    "ZAF": "South Africa"
+  }
+}

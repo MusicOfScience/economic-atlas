@@ -1,0 +1,5 @@
+PASS desktop: 72 annual historical tables, 2 CSV exports, 11 ranking checks, 22 research selectors, scenario controls, invalid import, keyboard navigation, no JS errors or page overflow
+PASS mobile: 72 annual historical tables, 2 CSV exports, 11 ranking checks, 22 research selectors, scenario controls, invalid import, keyboard navigation, no JS errors or page overflow
+BLOCKED WebKit: configured executable does not exist
+PASS offline remote Maddison load failure retains existing data
+PASS reserved WITS label rejected; actual WITS pilot accepted after distinct source label: Imported 15 trade observations from wits-reimport.csv. Source labels are user-supplied; provenance not independently verified.

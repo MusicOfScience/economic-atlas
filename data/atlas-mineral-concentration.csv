@@ -1,0 +1,25 @@
+mineral,year,mining,refining,status,source
+Copper,2021,46,57,Historical estimate,https://www.iea.org/reports/copper-2
+Copper,2024,48,59,Historical estimate,https://www.iea.org/reports/copper-2
+Copper,2030,50,60,IEA STEPS projection (2025 vintage),https://www.iea.org/reports/copper-2
+Copper,2040,53,60,IEA STEPS projection (2025 vintage),https://www.iea.org/reports/copper-2
+Lithium,2021,89,99,Historical estimate,https://www.iea.org/reports/lithium-2
+Lithium,2024,77,96,Historical estimate,https://www.iea.org/reports/lithium-2
+Lithium,2030,67,85,IEA STEPS projection (2025 vintage),https://www.iea.org/reports/lithium-2
+Lithium,2040,69,85,IEA STEPS projection (2025 vintage),https://www.iea.org/reports/lithium-2
+Nickel,2021,64,66,Historical estimate,https://www.iea.org/reports/nickel-2
+Nickel,2024,77,78,Historical estimate,https://www.iea.org/reports/nickel-2
+Nickel,2030,78,81,IEA STEPS projection (2025 vintage),https://www.iea.org/reports/nickel-2
+Nickel,2040,84,83,IEA STEPS projection (2025 vintage),https://www.iea.org/reports/nickel-2
+Cobalt,2021,76,82,Historical estimate,https://www.iea.org/reports/cobalt-2
+Cobalt,2024,81,89,Historical estimate,https://www.iea.org/reports/cobalt-2
+Cobalt,2030,83,87,IEA STEPS projection (2025 vintage),https://www.iea.org/reports/cobalt-2
+Cobalt,2040,82,86,IEA STEPS projection (2025 vintage),https://www.iea.org/reports/cobalt-2
+Graphite,2021,90,100,Historical estimate,https://www.iea.org/reports/graphite-2
+Graphite,2024,93,99,Historical estimate,https://www.iea.org/reports/graphite-2
+Graphite,2030,86,93,IEA STEPS projection (2025 vintage),https://www.iea.org/reports/graphite-2
+Graphite,2040,86,92,IEA STEPS projection (2025 vintage),https://www.iea.org/reports/graphite-2
+Magnet rare earths,2021,81,98,Historical estimate,https://www.iea.org/reports/rare-earth-elements-2025
+Magnet rare earths,2024,86,97,Historical estimate,https://www.iea.org/reports/rare-earth-elements-2025
+Magnet rare earths,2030,74,92,IEA STEPS projection (2025 vintage),https://www.iea.org/reports/rare-earth-elements-2025
+Magnet rare earths,2040,76,92,IEA STEPS projection (2025 vintage),https://www.iea.org/reports/rare-earth-elements-2025

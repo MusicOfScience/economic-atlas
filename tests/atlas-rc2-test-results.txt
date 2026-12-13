@@ -1,0 +1,6 @@
+PASS 3,600 historical ranks and magnitudes; annual transfer checksums passed in build
+PASS 572 WEO value matches; 8 unverified values and 5 jointly missing identified
+PASS all 150 WDI records match fresh pinned mirror; official reconciliation pending
+PASS 570 WEO scenario values independently recomputed
+PASS 740 demographic scenario values and ranks recomputed; input provenance pending
+PASS 1440 working age scenario values and ranks recomputed; input provenance pending

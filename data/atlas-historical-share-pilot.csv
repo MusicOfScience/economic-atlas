@@ -1,0 +1,577 @@
+year,iso3,world_ppp_gdp_share_pct,denominator_status,territorial_basis,source_url
+1951,CHN,5.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1952,CHN,6.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1953,CHN,6.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1954,CHN,6.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1955,CHN,6.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1956,CHN,6.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1957,CHN,6.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1958,CHN,6.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1959,CHN,5.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1960,CHN,5.3,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1961,CHN,4.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1962,CHN,4.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1963,CHN,4.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1964,CHN,4.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1965,CHN,5.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1966,CHN,5.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1967,CHN,5.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1968,CHN,4.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1969,CHN,4.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1970,CHN,5.2,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1971,CHN,5.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1972,CHN,5.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1973,CHN,5.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1974,CHN,5.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1975,CHN,5.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1976,CHN,5.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1977,CHN,5.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1978,CHN,5.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1979,CHN,5.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1980,CHN,5.9,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1981,CHN,6.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1982,CHN,6.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1983,CHN,6.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1984,CHN,7.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1985,CHN,7.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1986,CHN,7.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1987,CHN,8.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1988,CHN,8.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1989,CHN,8.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1990,CHN,7.9,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1991,CHN,8.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1992,CHN,8.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1993,CHN,9.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1994,CHN,9.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1995,CHN,9.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1996,CHN,9.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1997,CHN,9.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1998,CHN,9.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1999,CHN,9.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2000,CHN,9.9,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2001,CHN,10.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2002,CHN,10.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2003,CHN,10.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2004,CHN,11.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2005,CHN,11.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2006,CHN,12.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2007,CHN,12.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2008,CHN,12.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2009,CHN,13.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2010,CHN,14.3,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2011,CHN,14.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2012,CHN,15.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2013,CHN,15.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2014,CHN,16.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2015,CHN,17.1,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2016,CHN,17.7,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2017,CHN,18.2,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2018,CHN,18.8,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2019,CHN,19.3,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2020,CHN,20.4,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2021,CHN,20.8,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2022,CHN,20.7,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1951,USA,27.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1952,USA,27.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1953,USA,27.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1954,USA,26.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1955,USA,26.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1956,USA,25.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1957,USA,25.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1958,USA,24.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1959,USA,25.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1960,USA,24.5,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1961,USA,24.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1962,USA,24.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1963,USA,24.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1964,USA,24.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1965,USA,24.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1966,USA,24.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1967,USA,24.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1968,USA,24.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1969,USA,23.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1970,USA,22.4,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1971,USA,22.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1972,USA,22.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1973,USA,22.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1974,USA,21.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1975,USA,21.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1976,USA,21.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1977,USA,21.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1978,USA,21.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1979,USA,21.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1980,USA,21.1,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1981,USA,21.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1982,USA,20.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1983,USA,20.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1984,USA,21.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1985,USA,21.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1986,USA,21.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1987,USA,21.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1988,USA,21.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1989,USA,21.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1990,USA,21.5,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1991,USA,21.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1992,USA,21.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1993,USA,21.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1994,USA,21.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1995,USA,21.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1996,USA,21.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1997,USA,21.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1998,USA,21.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1999,USA,21.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2000,USA,21.6,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2001,USA,21.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2002,USA,20.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2003,USA,20.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2004,USA,20.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2005,USA,19.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2006,USA,19.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2007,USA,18.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2008,USA,18.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2009,USA,17.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2010,USA,17.0,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2011,USA,16.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2012,USA,16.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2013,USA,16.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2014,USA,15.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2015,USA,15.8,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2016,USA,15.6,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2017,USA,15.4,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2018,USA,15.3,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2019,USA,15.2,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2020,USA,15.2,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2021,USA,15.2,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2022,USA,15.0,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1951,IND,4.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1952,IND,3.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1953,IND,4.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1954,IND,4.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1955,IND,3.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1956,IND,3.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1957,IND,3.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1958,IND,3.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1959,IND,3.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1960,IND,3.9,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1961,IND,3.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1962,IND,3.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1963,IND,3.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1964,IND,3.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1965,IND,3.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1966,IND,3.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1967,IND,3.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1968,IND,3.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1969,IND,3.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1970,IND,3.4,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1971,IND,3.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1972,IND,3.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1973,IND,3.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1974,IND,3.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1975,IND,3.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1976,IND,3.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1977,IND,3.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1978,IND,3.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1979,IND,3.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1980,IND,3.2,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1981,IND,3.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1982,IND,3.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1983,IND,3.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1984,IND,3.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1985,IND,3.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1986,IND,3.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1987,IND,3.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1988,IND,3.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1989,IND,3.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1990,IND,4.1,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1991,IND,4.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1992,IND,4.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1993,IND,4.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1994,IND,4.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1995,IND,4.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1996,IND,4.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1997,IND,4.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1998,IND,4.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1999,IND,4.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2000,IND,4.7,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2001,IND,4.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2002,IND,4.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2003,IND,4.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2004,IND,5.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2005,IND,5.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2006,IND,5.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2007,IND,5.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2008,IND,5.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2009,IND,5.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2010,IND,6.0,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2011,IND,6.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2012,IND,6.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2013,IND,6.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2014,IND,6.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2015,IND,6.9,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2016,IND,7.3,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2017,IND,7.5,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2018,IND,7.7,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2019,IND,7.9,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2020,IND,7.5,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2021,IND,7.8,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2022,IND,8.1,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1951,GBR,6.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1952,GBR,6.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1953,GBR,5.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1954,GBR,6.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1955,GBR,5.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1956,GBR,5.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1957,GBR,5.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1958,GBR,5.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1959,GBR,5.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1960,GBR,5.4,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1961,GBR,5.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1962,GBR,5.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1963,GBR,5.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1964,GBR,5.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1965,GBR,4.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1966,GBR,4.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1967,GBR,4.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1968,GBR,4.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1969,GBR,4.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1970,GBR,4.4,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1971,GBR,4.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1972,GBR,4.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1973,GBR,4.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1974,GBR,4.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1975,GBR,4.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1976,GBR,3.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1977,GBR,3.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1978,GBR,3.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1979,GBR,3.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1980,GBR,3.6,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1981,GBR,3.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1982,GBR,3.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1983,GBR,3.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1984,GBR,3.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1985,GBR,3.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1986,GBR,3.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1987,GBR,3.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1988,GBR,3.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1989,GBR,3.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1990,GBR,3.5,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1991,GBR,3.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1992,GBR,3.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1993,GBR,3.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1994,GBR,3.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1995,GBR,3.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1996,GBR,3.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1997,GBR,3.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1998,GBR,3.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1999,GBR,3.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2000,GBR,3.2,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2001,GBR,3.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2002,GBR,3.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2003,GBR,3.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2004,GBR,3.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2005,GBR,2.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2006,GBR,2.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2007,GBR,2.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2008,GBR,2.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2009,GBR,2.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2010,GBR,2.4,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2011,GBR,2.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2012,GBR,2.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2013,GBR,2.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2014,GBR,2.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2015,GBR,2.3,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2016,GBR,2.2,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2017,GBR,2.2,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2018,GBR,2.2,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2019,GBR,2.1,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2020,GBR,2.0,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2021,GBR,2.0,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2022,GBR,2.0,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1951,DEU,5.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1952,DEU,5.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1953,DEU,5.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1954,DEU,5.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1955,DEU,5.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1956,DEU,6.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1957,DEU,6.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1958,DEU,6.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1959,DEU,6.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1960,DEU,6.7,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1961,DEU,6.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1962,DEU,6.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1963,DEU,6.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1964,DEU,6.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1965,DEU,6.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1966,DEU,6.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1967,DEU,6.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1968,DEU,6.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1969,DEU,6.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1970,DEU,6.1,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1971,DEU,6.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1972,DEU,6.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1973,DEU,5.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1974,DEU,5.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1975,DEU,5.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1976,DEU,5.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1977,DEU,5.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1978,DEU,5.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1979,DEU,5.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1980,DEU,5.5,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1981,DEU,5.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1982,DEU,5.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1983,DEU,5.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1984,DEU,5.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1985,DEU,5.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1986,DEU,5.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1987,DEU,4.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1988,DEU,4.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1989,DEU,4.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1990,DEU,4.7,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1991,DEU,4.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1992,DEU,4.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1993,DEU,4.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1994,DEU,4.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1995,DEU,4.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1996,DEU,4.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1997,DEU,4.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1998,DEU,4.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1999,DEU,4.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2000,DEU,4.5,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2001,DEU,4.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2002,DEU,4.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2003,DEU,4.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2004,DEU,4.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2005,DEU,4.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2006,DEU,4.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2007,DEU,3.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2008,DEU,3.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2009,DEU,3.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2010,DEU,3.7,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2011,DEU,3.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2012,DEU,3.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2013,DEU,3.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2014,DEU,3.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2015,DEU,3.4,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2016,DEU,3.4,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2017,DEU,3.3,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2018,DEU,3.2,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2019,DEU,3.2,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2020,DEU,3.2,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2021,DEU,3.0,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2022,DEU,3.0,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1951,FRA,4.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1952,FRA,4.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1953,FRA,3.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1954,FRA,4.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1955,FRA,4.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1956,FRA,4.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1957,FRA,4.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1958,FRA,4.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1959,FRA,4.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1960,FRA,4.1,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1961,FRA,4.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1962,FRA,4.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1963,FRA,4.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1964,FRA,4.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1965,FRA,4.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1966,FRA,4.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1967,FRA,4.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1968,FRA,4.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1969,FRA,4.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1970,FRA,4.3,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1971,FRA,4.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1972,FRA,4.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1973,FRA,4.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1974,FRA,4.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1975,FRA,4.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1976,FRA,4.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1977,FRA,4.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1978,FRA,4.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1979,FRA,4.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1980,FRA,4.1,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1981,FRA,4.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1982,FRA,4.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1983,FRA,4.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1984,FRA,3.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1985,FRA,3.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1986,FRA,3.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1987,FRA,3.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1988,FRA,3.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1989,FRA,3.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1990,FRA,3.8,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1991,FRA,3.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1992,FRA,3.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1993,FRA,3.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1994,FRA,3.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1995,FRA,3.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1996,FRA,3.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1997,FRA,3.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1998,FRA,3.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1999,FRA,3.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2000,FRA,3.4,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2001,FRA,3.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2002,FRA,3.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2003,FRA,3.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2004,FRA,3.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2005,FRA,3.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2006,FRA,2.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2007,FRA,2.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2008,FRA,2.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2009,FRA,2.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2010,FRA,2.6,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2011,FRA,2.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2012,FRA,2.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2013,FRA,2.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2014,FRA,2.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2015,FRA,2.3,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2016,FRA,2.3,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2017,FRA,2.2,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2018,FRA,2.2,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2019,FRA,2.2,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2020,FRA,2.1,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2021,FRA,2.1,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2022,FRA,2.1,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1951,JPN,3.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1952,JPN,3.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1953,JPN,3.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1954,JPN,3.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1955,JPN,3.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1956,JPN,3.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1957,JPN,3.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1958,JPN,4.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1959,JPN,4.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1960,JPN,4.5,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1961,JPN,4.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1962,JPN,5.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1963,JPN,5.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1964,JPN,5.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1965,JPN,5.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1966,JPN,5.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1967,JPN,6.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1968,JPN,6.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1969,JPN,7.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1970,JPN,7.4,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1971,JPN,7.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1972,JPN,7.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1973,JPN,7.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1974,JPN,7.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1975,JPN,7.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1976,JPN,7.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1977,JPN,7.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1978,JPN,7.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1979,JPN,7.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1980,JPN,7.8,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1981,JPN,7.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1982,JPN,8.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1983,JPN,8.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1984,JPN,8.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1985,JPN,8.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1986,JPN,8.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1987,JPN,8.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1988,JPN,8.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1989,JPN,8.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1990,JPN,8.6,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1991,JPN,8.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1992,JPN,8.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1993,JPN,8.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1994,JPN,8.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1995,JPN,8.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1996,JPN,8.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1997,JPN,7.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1998,JPN,7.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1999,JPN,7.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2000,JPN,7.0,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2001,JPN,6.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2002,JPN,6.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2003,JPN,6.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2004,JPN,6.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2005,JPN,6.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2006,JPN,5.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2007,JPN,5.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2008,JPN,5.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2009,JPN,5.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2010,JPN,5.0,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2011,JPN,4.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2012,JPN,4.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2013,JPN,4.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2014,JPN,4.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2015,JPN,4.4,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2016,JPN,4.3,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2017,JPN,4.2,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2018,JPN,4.1,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2019,JPN,4.0,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2020,JPN,3.9,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2021,JPN,3.8,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2022,JPN,3.7,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1951,RUS,3.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1952,RUS,4.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1953,RUS,4.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1954,RUS,4.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1955,RUS,4.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1956,RUS,4.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1957,RUS,4.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1958,RUS,4.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1959,RUS,4.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1960,RUS,5.0,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1961,RUS,5.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1962,RUS,5.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1963,RUS,5.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1964,RUS,5.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1965,RUS,5.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1966,RUS,5.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1967,RUS,5.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1968,RUS,5.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1969,RUS,5.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1970,RUS,5.5,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1971,RUS,5.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1972,RUS,5.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1973,RUS,5.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1974,RUS,5.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1975,RUS,5.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1976,RUS,5.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1977,RUS,5.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1978,RUS,5.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1979,RUS,5.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1980,RUS,5.3,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1981,RUS,5.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1982,RUS,5.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1983,RUS,5.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1984,RUS,5.0,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1985,RUS,4.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1986,RUS,4.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1987,RUS,4.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1988,RUS,4.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1989,RUS,4.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1990,RUS,4.3,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1991,RUS,4.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1992,RUS,3.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1993,RUS,3.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1994,RUS,2.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1995,RUS,2.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1996,RUS,2.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1997,RUS,2.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1998,RUS,2.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+1999,RUS,2.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2000,RUS,2.6,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2001,RUS,2.7,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2002,RUS,2.8,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2003,RUS,2.9,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2004,RUS,3.1,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2005,RUS,3.2,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2006,RUS,3.3,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2007,RUS,3.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2008,RUS,3.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2009,RUS,3.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2010,RUS,3.5,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2011,RUS,3.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2012,RUS,3.6,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2013,RUS,3.5,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2014,RUS,3.4,secondary reconstructed denominator,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2015,RUS,3.2,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2016,RUS,3.1,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2017,RUS,3.1,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2018,RUS,3.1,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2019,RUS,3.0,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2020,RUS,3.0,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2021,RUS,3.0,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/
+2022,RUS,2.9,published benchmark,fixed modern borders,https://chinainfigures.com/indicators/world-gdp-share-ppp/

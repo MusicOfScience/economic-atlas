@@ -1,0 +1,61 @@
+subset,horizon,window,model,n,mae_log,rmse_log
+all,1,all,Persistence,780,0.130528,0.249368
+all,1,all,Resource gap,780,0.128996,0.246159
+all,1,all,Conflict only,780,0.131562,0.250207
+all,1,all,Gap + conflict,780,0.128814,0.246337
+all,1,all,Gap + primary participation,780,0.129247,0.246355
+all,1,all,Gap + lagged conflict,780,0.128903,0.246302
+all,1,all,Historical mean,780,0.132337,0.248343
+all,1,all,Historical mean + conflict,780,0.132385,0.248422
+all,1,all,Gap + historical mean,780,0.128803,0.245533
+all,1,all,Gap + historical mean + conflict,780,0.128865,0.24567
+all,5,all,Persistence,676,0.316066,0.46871
+all,5,all,Resource gap,676,0.292674,0.438319
+all,5,all,Conflict only,676,0.32606,0.4791
+all,5,all,Gap + conflict,676,0.294392,0.440184
+all,5,all,Gap + primary participation,676,0.295195,0.441033
+all,5,all,Gap + lagged conflict,676,0.294182,0.439861
+all,5,all,Historical mean,676,0.316555,0.457587
+all,5,all,Historical mean + conflict,676,0.318096,0.458704
+all,5,all,Gap + historical mean,676,0.287387,0.429008
+all,5,all,Gap + historical mean + conflict,676,0.288854,0.430447
+all,5,nonoverlap,Persistence,156,0.293153,0.422849
+all,5,nonoverlap,Resource gap,156,0.273252,0.404613
+all,5,nonoverlap,Conflict only,156,0.301749,0.443263
+all,5,nonoverlap,Gap + conflict,156,0.275343,0.406268
+all,5,nonoverlap,Gap + primary participation,156,0.274941,0.405338
+all,5,nonoverlap,Gap + lagged conflict,156,0.274571,0.405731
+all,5,nonoverlap,Historical mean,156,0.295924,0.425353
+all,5,nonoverlap,Historical mean + conflict,156,0.297231,0.425944
+all,5,nonoverlap,Gap + historical mean,156,0.268387,0.396114
+all,5,nonoverlap,Gap + historical mean + conflict,156,0.270016,0.397306
+exclude_USA_CHN,1,all,Persistence,720,0.124835,0.243514
+exclude_USA_CHN,1,all,Resource gap,720,0.122975,0.24008
+exclude_USA_CHN,1,all,Conflict only,720,0.124749,0.243948
+exclude_USA_CHN,1,all,Gap + conflict,720,0.12276,0.240225
+exclude_USA_CHN,1,all,Gap + primary participation,720,0.123098,0.240255
+exclude_USA_CHN,1,all,Gap + lagged conflict,720,0.122918,0.240207
+exclude_USA_CHN,1,all,Historical mean,720,0.127366,0.24171
+exclude_USA_CHN,1,all,Historical mean + conflict,720,0.127592,0.241896
+exclude_USA_CHN,1,all,Gap + historical mean,720,0.124282,0.238816
+exclude_USA_CHN,1,all,Gap + historical mean + conflict,720,0.124208,0.238959
+exclude_USA_CHN,5,all,Persistence,624,0.280233,0.42851
+exclude_USA_CHN,5,all,Resource gap,624,0.260721,0.405489
+exclude_USA_CHN,5,all,Conflict only,624,0.285549,0.432682
+exclude_USA_CHN,5,all,Gap + conflict,624,0.262247,0.406385
+exclude_USA_CHN,5,all,Gap + primary participation,624,0.26278,0.406239
+exclude_USA_CHN,5,all,Gap + lagged conflict,624,0.262064,0.405926
+exclude_USA_CHN,5,all,Historical mean,624,0.28383,0.421622
+exclude_USA_CHN,5,all,Historical mean + conflict,624,0.285822,0.422674
+exclude_USA_CHN,5,all,Gap + historical mean,624,0.259862,0.400022
+exclude_USA_CHN,5,all,Gap + historical mean + conflict,624,0.26138,0.400857
+exclude_USA_CHN,5,nonoverlap,Persistence,144,0.247007,0.355605
+exclude_USA_CHN,5,nonoverlap,Resource gap,144,0.230986,0.342107
+exclude_USA_CHN,5,nonoverlap,Conflict only,144,0.249895,0.361965
+exclude_USA_CHN,5,nonoverlap,Gap + conflict,144,0.232583,0.342713
+exclude_USA_CHN,5,nonoverlap,Gap + primary participation,144,0.2344,0.341976
+exclude_USA_CHN,5,nonoverlap,Gap + lagged conflict,144,0.232469,0.342459
+exclude_USA_CHN,5,nonoverlap,Historical mean,144,0.253591,0.355985
+exclude_USA_CHN,5,nonoverlap,Historical mean + conflict,144,0.255347,0.356851
+exclude_USA_CHN,5,nonoverlap,Gap + historical mean,144,0.231259,0.338456
+exclude_USA_CHN,5,nonoverlap,Gap + historical mean + conflict,144,0.233059,0.339023
