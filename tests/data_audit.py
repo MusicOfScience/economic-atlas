@@ -46,8 +46,11 @@ def raw_blob(url,expected):
     actual=hashlib.sha1(f"blob {len(raw)}\0".encode()+raw).hexdigest()
     check(actual==expected,f"Pinned source changed: {actual}, expected {expected}")
     return raw
-def source_audit():
+def source_audit(fixture=None):
     raw=raw_blob("https://raw.githubusercontent.com/datasets/gdp-per-capita-long-run/main/data/maddison-gdp-per-capita.csv","20f183dfe47ab9205a3d21c0356b42514277ece1")
+    if fixture:
+        fixture.parent.mkdir(parents=True,exist_ok=True)
+        fixture.write_bytes(raw)
     groups=defaultdict(list)
     seen=set()
     for r in csv.DictReader(io.StringIO(raw.decode("utf-8-sig"))):
@@ -66,9 +69,26 @@ def source_audit():
             a=actual[y,i]
             check(a["iso3"]==c and int(a["covered_economies"])==len(rows) and abs(float(a["gdp_billion_2011_international_dollars"])-math.floor(g*10+0.5)/10)<1e-8,f"Source mismatch {y} rank {i}")
     print("PASS: original Maddison bytes verified and 3,600 top-50 values, ranks and coverage reproduced.")
+    wdi=raw_blob("https://raw.githubusercontent.com/open-source-modelling/IMF_GDP_pipeline/main/data/processed/gdp_ppp_wide.csv","fd2ead1af4f58f01c11e0e673156ebccf6514ba8")
+    rows=list(csv.DictReader(io.StringIO(wdi.decode("utf-8-sig"))))
+    actual={(int(r["year"]),int(r["rank"])):r for r in read_csv("atlas-wdi-2023-2025-top50.csv")}
+    for y,count in [(2023,197),(2024,195),(2025,185)]:
+        values=[]
+        for r in rows:
+            if r["is_aggregate"]!="False": continue
+            try: g=float(r[str(y)])
+            except ValueError: continue
+            if math.isfinite(g) and g>0: values.append((r["country_code"],g))
+        values.sort(key=lambda r:-r[1])
+        check(len(values)==count,f"WDI coverage {y}")
+        for i,(code,value) in enumerate(values[:50],1):
+            r=actual[y,i]
+            check(r["iso3"]==code and float(r["gdp_billion_current_international_dollars_rounded"])==math.floor(value/1e9+0.5),f"WDI mismatch {y} rank {i}")
+    print("PASS: pinned WDI mirror bytes verified and 150 ranks and GDP values reproduced.")
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--source",action="store_true")
+    p.add_argument("--fixture",type=Path,help="Write verified Maddison bytes for browser tests")
     a=p.parse_args()
     static_audit()
-    if a.source: source_audit()
+    if a.source or a.fixture: source_audit(a.fixture)

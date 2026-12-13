@@ -9,12 +9,6 @@ on:
       - 'research/**'
   pull_request:
   workflow_dispatch:
-    inputs:
-      verify_source:
-        description: 'Also download and verify pinned Maddison source bytes'
-        required: false
-        type: boolean
-        default: false
 permissions:
   contents: read
 concurrency:
@@ -31,10 +25,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python tests/data_audit.py
-      - if: github.event_name == 'workflow_dispatch' && inputs.verify_source
-        run: python tests/data_audit.py --source
+      - run: python tests/data_audit.py --source --fixture "$RUNNER_TEMP/maddison-original.csv"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-maddison-fixture
+          path: ${{ runner.temp }}/maddison-original.csv
+          retention-days: 1
   browser:
+    needs: data
     strategy:
       fail-fast: false
       matrix:
@@ -50,4 +48,8 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install playwright==1.51.0
       - run: python -m playwright install --with-deps ${{ matrix.engine }}
-      - run: python tests/browser_smoke.py --engine ${{ matrix.engine }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: verified-maddison-fixture
+          path: ${{ runner.temp }}/atlas-fixture
+      - run: python tests/browser_smoke.py --engine ${{ matrix.engine }} --fixture "$RUNNER_TEMP/atlas-fixture/maddison-original.csv"

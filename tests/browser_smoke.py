@@ -1,13 +1,13 @@
 """Offline browser regression against the active visual release."""
-import argparse
+import argparse, csv, math, tempfile
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 ROOT=Path(__file__).resolve().parents[1]
-def run(engine, width, height):
+def run(engine, width, height, fixture=None):
     with sync_playwright() as p:
         browser=getattr(p,engine).launch()
-        page=browser.new_page(viewport={"width":width,"height":height},offline=True)
+        page=browser.new_page(viewport={"width":width,"height":height},offline=True,accept_downloads=True)
         errors=[]
         page.on("pageerror",lambda e:errors.append(str(e)))
         page.set_content((ROOT/"index.html").read_text(encoding="utf-8"),wait_until="domcontentloaded",timeout=30000)
@@ -46,6 +46,34 @@ def run(engine, width, height):
         assert page.locator("#storyTech svg").count()==1
         page.locator("#legacyAtlas").evaluate("(el)=>el.open=true")
         assert page.locator("#r13rows tr").count()==50
+        if fixture:
+            page.locator("#sourceTools").evaluate("(el)=>el.open=true")
+            page.locator("#mirrorFile").set_input_files(str(fixture))
+            page.wait_for_function("window.atlasTest.getState().active==='mpd'",timeout=30000)
+            rows=page.evaluate("window.atlasTest.sources.mpd.rows")
+            assert len(rows)==11460,len(rows)
+            with (ROOT/"data/atlas-maddison-top50-full-magnitudes.csv").open() as f:
+                expected=list(csv.DictReader(f))
+            byyear={}
+            for r in rows: byyear.setdefault(r["y"],[]).append(r)
+            for r in expected:
+                year,rank=int(r["year"]),int(r["rank"])
+                # Sort once per year below instead of assuming source order.
+                if rank==1: byyear[year].sort(key=lambda x:-x["v"])
+                entry=byyear[year][rank-1]
+                assert entry["id"]==r["iso3"],(year,rank,entry["id"])
+                assert math.floor(entry["v"]/1e8+0.5)/10==float(r["gdp_billion_2011_international_dollars"])
+                assert len(byyear[year])==int(r["covered_economies"])
+            with page.expect_download(timeout=30000) as download:
+                page.locator("#exportHistory").click()
+            with download.value.path().open() as f:
+                exported=list(csv.DictReader(f))
+            assert len(exported)==11460
+            assert len({(r["iso3"],r["year"]) for r in exported})==11460
+            page.locator("#mirrorFile").set_input_files({"name":"invalid.csv","mimeType":"text/csv","buffer":b"invalid,header\n1,2\n"})
+            page.wait_for_function("document.getElementById('status').textContent.includes('Mirror import failed')")
+            assert page.evaluate("window.atlasTest.sources.mpd.rows.length")==11460
+            print(f"PASS: {engine} {width}x{height}, pinned full Maddison import, 3,600 rank/value comparisons, 11,460-row export and invalid-file retention.")
         page.locator("#legacyAtlas").evaluate("(el)=>el.open=false")
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),"Horizontal overflow"
         assert not errors,errors
@@ -54,6 +82,7 @@ def run(engine, width, height):
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--engine",choices=["chromium","webkit"],required=True)
+    p.add_argument("--fixture",type=Path)
     a=p.parse_args()
     for w,h in [(1440,1000),(390,844)]:
-        run(a.engine,w,h)
+        run(a.engine,w,h,a.fixture)
